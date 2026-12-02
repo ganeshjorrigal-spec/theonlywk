@@ -26,4 +26,4 @@
 - [x] Ganesh decides S09 eyeline: to camera (fine)
 - [x] Review S03-S19 prompts against round 2/3 rules; rewrite (D16)
 - [x] Combine same-setup shots (D17: all five plus S03+S04); prompts rewritten
-- [ ] Ganesh decides: first-frame workflow for staged shots + split RUN B (QC round 4)
+- [x] Ganesh approved first-frame workflow (D18); stills + Frames to Video prompts in docs/prompts/flow/02-first-frames.md

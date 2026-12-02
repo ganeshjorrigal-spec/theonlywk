@@ -29,7 +29,7 @@ Updated: 2026-12-03
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next si## QC status
-- S01 approved (0.60-2.40s), S02 approved (round 2), S09 approved pending listen (2.75-6.40s), S01i needs regen. See docs/qc/2026-12-03_round3.md.
+- Approved: S01 (0.60-2.40), S02, S09 (2.75-6.40, pending listen), RUN C (0.5-7.9), S05 (4.3-7.5), S12b. Failed: S01i, RUN A, RUN B. See docs/qc/2026-12-03_round4.md.
 
 ## Next single action
-Ganesh runs the D17 generation queue at the top of docs/prompts/flow/01-shots.md (12 runs, Paris first, S01i regen), listens to S01 and S09, and uploads the mp4s for av_qc.py round 4.
+Ganesh generates still FA and FB1 (docs/prompts/flow/02-first-frames.md), checks the set and the kneel, then runs RUN A and RUN B1 with Frames to Video and uploads the mp4s.

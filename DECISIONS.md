@@ -19,6 +19,7 @@
 | D15 | 2026-12-03 | S01 take approved with phone at ear; S01i stays phone-flat on speaker, the cut implies the switch | Round 3 QC: best performance so far, continuity reads | Claude (proposed) |
 | D16 | 2026-12-03 | S03-S19 prompts rewritten to the round 2/3 clip rules: negatives first, start mid-action, one line or action, 'holds still, silent'; S06 ellipsis removed; S18 Dheeraj silent (line over S17); 8s takes trimmed | Same failure modes would recur in every shot otherwise | Claude (proposed) |
 | D17 | 2026-12-03 | Combine same-setup shots into single 8s Flow runs: S03+S04, S06+S07+S08, S12a+S12c, S13+S14, S15+S16, S17+S19; remaining runs 19 to 12. Clip rule revised: one camera setup per run, several lines allowed, no action or emotion change inside a line | Every Flow take is 8s whatever the shot length; fewer runs, and voices stay consistent within a take | Ganesh |
+| D18 | 2026-12-03 | Studio shots with staging (RUN A, B, D, E; F optional) use a first frame: approved Flow still, then Frames to Video. RUN B split into B1 (S06 + S08 tail) and B2 (S07). One still (FD) serves RUN D and E | QC round 4: set drift and ignored poses | Ganesh |
 
 ## Open questions
 - Q1: Are brand assets (logo, fonts, colours) available for the end card?

@@ -14,15 +14,12 @@
 
 ---
 
-## Generation queue (D17: 12 runs left, down from 19)
-Approved, do not regenerate: S01, S02, S09.
-1. RUN C (S12a+c) and S12b, the riskiest, first
-2. S01i (regen, high angle)
-3. RUN A (S03+S04), S05
-4. RUN B (S06+S07+S08)
-5. S10 (1 run, or 3 if the time-lapse morphs), S11
-6. RUN D (S13+S14), RUN E (S15+S16)
-7. RUN F (S17+S19), S18
+## Generation queue (D17 + D18)
+Approved, do not regenerate: S01, S02, S09, RUN C (0.5-7.9s), S05 (4.3-7.5s), S12b.
+1. S01i (regen, high angle)
+2. Studio first-frame shots, in `02-first-frames.md`: FA→RUN A, FB1→RUN B1, FB2→RUN B2, FD→RUN D + RUN E
+3. S10 (Frames to Video), S11
+4. RUN F, S18
 
 ---
 
@@ -44,7 +41,7 @@ Close-up, 85mm, static. Only one person in frame, no foreground figures or shoul
 ```
 Generate at 8s and trim. No ellipsis in the line: an ellipsis ("…") in the quoted dialogue makes Veo insert a long pause.
 
-### S03+S04 RUN A: crew demands (ingredients: makeup, venue, studio)
+### S03+S04 RUN A: crew demands. SUPERSEDED by FA + RUN A in 02-first-frames.md (round 4 fail: wrong room)
 ```
 No captions, no subtitles, no on-screen text of any kind. Medium-wide shot, 35mm, static. Inside a white shoot studio. Foreground right: a 35-year-old Indian woman makeup artist in a black apron stands beside a large glowing ring light. Background left: a studio doorway where a sweaty 52-year-old Indian man with a grey moustache is already leaning in, holding up an AC remote. Within the first half second the woman in the black apron says flatly in Hindi, in one breath: "Sir, ring light ke pandrah hazaar extra lagenge." Immediately after, the man at the door shouts in Hindi: "Do baje ke baad AC band!" Then both hold still, silent. Only these two people speak. [style block]
 ```
@@ -56,7 +53,7 @@ No captions, no subtitles, no on-screen text of any kind. Insert, static. A wall
 ```
 Mute the clip; lay in the ElevenLabs AC-shutdown SFX.
 
-### S06+S07+S08 RUN B: breaking point (ingredients: varun, sunny, studio)
+### S06+S07+S08 RUN B: breaking point. SUPERSEDED by RUN B1 + B2 in 02-first-frames.md (round 4 fail: no kneel, Sunny silent)
 ```
 No captions, no subtitles, no on-screen text of any kind. Wide shot, 24mm, low angle, very slow push-in to a medium shot. In the middle of the white cyclorama the man in the rust-orange overshirt is already on his knees with both arms thrown up toward the studio lights like a tragic Bollywood hero. Within the first half second he cries out in Hindi: "Bhagwan utha le mujhe," then one short dramatic beat, then: "isse achha Excel bhar leta." He stays frozen, arms up. A calm 30-year-old Indian man in a grey hoodie and round glasses steps into frame from the left holding an unbranded yellow chips packet, stops beside him and asks casually in Hindi, mouth full: "Bhai, kya hua?" The kneeling man then waves his arms frantically at the ring light and the air conditioner with one frustrated wordless groan. Then both hold still, silent. Idle crew stay still in the background. [style block]
 ```
@@ -88,12 +85,12 @@ S12b: No captions, no subtitles, no on-screen text of any kind. No label text on
 ```
 Cut: balcony step, bottle (S12b), turn to camera. Composite inside the laptop screen first, then go full screen. Mute both; the music carries them.
 
-### S13+S14 RUN D: "Paris?!" (ingredients: varun, sunny, studio, night)
+### S13+S14 RUN D: "Paris?!". Use the Frames to Video version from FD in 02-first-frames.md
 ```
 No captions, no subtitles, no on-screen text of any kind. Two-shot, 35mm, static, night, warm desk lamp. At a production table: the man in the rust-orange overshirt sits on the left, already staring stunned at an open laptop whose screen faces away from camera; the man in the grey hoodie and round glasses sits on the right, mouth empty, an unbranded yellow chips packet at chest height. Within the first half second the man in the rust-orange overshirt says in Hindi in one breath: "Bina actor ke? Paris?!" Then the man in the grey hoodie replies deadpan in Hindi: "Actor birthday pe gaya. Ad Paris gaya." Only after his line does he pop a chip into his mouth. Then both hold still, silent. [style block]
 ```
 
-### S15+S16 RUN E: brand line (ingredients: varun, sunny, studio, night)
+### S15+S16 RUN E: brand line. Use the Frames to Video version from FD in 02-first-frames.md
 ```
 No captions, no subtitles, no on-screen text of any kind. Same two-shot, 35mm, static, night, warm desk lamp, same table and laptop. The man in the rust-orange overshirt leans toward the man in the grey hoodie and, within the first half second, whispers in awe in Hindi in one breath: "Bhai tu kaunsa kala jaadu seekh ke aaya hai?" The man in the grey hoodie and round glasses turns to camera, deadpan, and says clearly in Hindi-English, with a short beat at each full stop: "Kala jaadu nahi. The Only Workshop. AI Ad Creation. Sunday ko." Then both hold still, silent. [style block]
 ```
