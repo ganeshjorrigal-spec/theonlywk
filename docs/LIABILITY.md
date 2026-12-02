@@ -3,7 +3,7 @@
 | Service | What it costs | Hard stop | Notes |
 |---|---|---|---|
 | Google Flow (Veo 3.1) | Credits per generation; Quality costs more than Fast | Use Fast for all test takes; Quality only for approved shots | No automation; every generation is manual |
-| ElevenLabs | Characters / credits per generation | Stay within plan quota | No API keys stored in this repo |
+| ElevenLabs | Credits per generation (music ~900/take, SFX ~50/take, TTS ~93/take) | Free plan: stay within monthly quota; per-minute limit applies | ~3,400 credits used on 2026-12-02; no API keys stored in this repo |
 | Gemini Deep Research | Included in plan | n/a | |
 
 No scheduled jobs, webhooks or automated senders exist in this project.

@@ -13,3 +13,5 @@
 - [ ] Ganesh shares Gemini deep research output; archive + distil into docs/research/{market,audience}/
 - [x] Ganesh reviews concept v2; answers Q4, Q5, Q8
 - [ ] Generate assets A1-A9 in Flow, then test takes S01, S02, S09
+- [ ] Ganesh picks a Dheeraj voice preview; Claude saves it and generates lines 1 and 17
+- [ ] Ganesh picks VO, SFX and music takes; check music for vocals; regenerate groove 2nd take if wanted
