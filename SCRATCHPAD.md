@@ -5,3 +5,5 @@
 - [ ] Ganesh reviews docs/film-bible/02-concept.md and answers Q3 to Q7
 - [ ] Gemini deep research: save output to docs/archive when ready
 - [ ] Share brand assets (logo, fonts, colours)
+- [x] Review Ganesh's Skit 1 (desi excuse) for elements to merge into concept v1
+- [ ] Ganesh approves merged v2 outline; then rewrite docs/film-bible/02-concept.md as v2
