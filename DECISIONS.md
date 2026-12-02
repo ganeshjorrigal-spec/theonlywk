@@ -9,7 +9,14 @@
 | D5 | 2026-12-02 | Reference film study and secondary research outsourced to Gemini; only distilled output enters the repo | Conserve tokens | Ganesh |
 | D6 | 2026-12-02 | Repo-native memory (Profile B), Claude only; Ganesh reviews every milestone | One store, git history | Ganesh |
 | D7 | 2026-12-02 | Replicate the reference films' quality, never their concept, characters or lines | Originality | Ganesh |
+| D8 | 2026-12-02 | Pivot: film promotes AI Ad Creation Live workshop, not Only AI Summit 2.0 | Brief changed | Ganesh |
+| D9 | 2026-12-02 | Base concept: agency coordinator whose shoot collapses; friend says "Main hoon na" and makes the ad with AI, learnt at The Only Workshop | Ganesh's concept; refined in docs/film-bible/02-concept.md | Ganesh |
 
 ## Open questions
 - Q1: Are brand assets (logo, fonts, colours) available for the end card?
-- Q2: Does onlyaisummit.com show speakers or a visual identity we should reflect?
+- Q2: CLOSED (summit no longer the product, D8)
+- Q3: Keep '5 ghante' as spoken line or imply the time? (brand page makes no time claim)
+- Q4: 45s acceptable, or cut to ~41s?
+- Q5: Fictional film-within-film product 'Aamzy' mango fizz OK?
+- Q6: Only Film A was analysed by Gemini; is there a Film B?
+- Q7: Deep research prompt targeted the summit; refocus addendum needed for AI ad creation audience?

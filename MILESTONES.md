@@ -15,7 +15,7 @@ Acceptance: files exist and are pushed; prompts are in `docs/prompts/`.
 Reviewed by: —
 
 ## M1 Discover (inputs, mostly outsourced to Gemini)
-Status: NOT STARTED
+Status: IN PROGRESS (M1.3 Film A distilled; Film B and M1.4 pending)
 - M1.1 Brand understanding: The Only Workshop, its voice, visual identity, proof points
 - M1.2 Product understanding: Summit 2.0 offer, format, outcomes, CTA
 - M1.3 Reference film study (Gemini prompt 01): shot-by-shot breakdown + quality bar spec + do-not-copy list
@@ -34,7 +34,7 @@ Acceptance: `docs/film-bible/01-strategy.md` fits on one page; every claim has a
 Reviewed by: —
 
 ## M3 Concept
-Status: NOT STARTED
+Status: IN PROGRESS (v1 concept + storyboard drafted from Ganesh's concept, awaiting review; M2 strategy drafted inside it)
 - M3.1 Three concepts with varied format and framework (idea, format, framework, why it works, why it might fail)
 - M3.2 Originality check against the reference films
 - M3.3 Concept chosen and logged in DECISIONS.md
