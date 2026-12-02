@@ -29,7 +29,9 @@ Updated: 2026-12-03
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next si## QC status
-- Approved: S01 (0.60-2.40), S02, S09 (2.75-6.40, pending listen), RUN C (0.5-7.9), S05 (4.3-7.5), S12b. Failed: S01i, RUN A, RUN B. See docs/qc/2026-12-03_round4.md.
+- Approved: S01, S02, S09, S05, RUN C, S12b, RUN A, RUN B1, RUN B2, RUN D, RUN E (punch-in hides a burned-in subtitle). Trims in docs/qc/2026-12-03_round5.md and round 3/4.
+- Left: S01i, S10, S11, RUN F, S18.
+- Edit: HyperFrames via the Claude connector (D19).
 
 ## Next single action
-Ganesh generates still FA and FB1 (docs/prompts/flow/02-first-frames.md), checks the set and the kneel, then runs RUN A and RUN B1 with Frames to Video and uploads the mp4s.
+Ganesh generates S01i, S10, S11, RUN F, S18 and uploads them with the chosen ElevenLabs audio; Claude QCs, then builds the HyperFrames edit.

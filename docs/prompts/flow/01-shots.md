@@ -15,11 +15,13 @@
 ---
 
 ## Generation queue (D17 + D18)
-Approved, do not regenerate: S01, S02, S09, RUN C (0.5-7.9s), S05 (4.3-7.5s), S12b.
-1. S01i (regen, high angle)
-2. Studio first-frame shots, in `02-first-frames.md`: FA→RUN A, FB1→RUN B1, FB2→RUN B2, FD→RUN D + RUN E
-3. S10 (Frames to Video), S11
-4. RUN F, S18
+Approved (see docs/qc): S01, S02, S09, S05, RUN C, S12b, RUN A, RUN B1, RUN B2, RUN D, RUN E (punch-in fix).
+Left to generate:
+1. S01i (regen, high angle; plain Ingredients to Video is fine, no people)
+2. S10 time-skip (Frames to Video from an A8 still with Varun asleep and Sunny typing)
+3. S11 (use a first frame: FD still with Varun asleep in the chair, or a new night still)
+4. RUN F (S17+S19) from the FF still in 02-first-frames.md
+5. S18 Dheeraj + dog (Ingredients to Video; check face vs the standee)
 
 ---
 

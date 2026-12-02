@@ -27,3 +27,6 @@
 - [x] Review S03-S19 prompts against round 2/3 rules; rewrite (D16)
 - [x] Combine same-setup shots (D17: all five plus S03+S04); prompts rewritten
 - [x] Ganesh approved first-frame workflow (D18); stills + Frames to Video prompts in docs/prompts/flow/02-first-frames.md
+- [ ] Generate S01i, S10, S11, RUN F, S18 (queue in 01-shots.md)
+- [ ] Ganesh uploads the chosen ElevenLabs audio (Dheeraj lines 1 and 17, VO, SFX, music) for the HyperFrames edit
+- [ ] Ganesh listens to first syllables of RUN B1 and RUN D, and all lines in round 5

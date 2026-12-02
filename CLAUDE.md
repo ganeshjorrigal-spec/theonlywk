@@ -30,5 +30,5 @@ Run its acceptance checks, record evidence in today's log, mark READY FOR REVIEW
 - Writing style: no em dashes; use commas, colons, semicolons or restructured sentences.
 - Do not reference classroom material or sessions in any output that will be submitted.
 - HTML or visual outputs use light backgrounds unless asked otherwise.
-- Toolchain: Google Flow (Veo 3.1 Fast for tests, Veo 3.1 Quality for finals), ElevenLabs for voice and SFX, a desktop editor for assembly. Real logos are placed in the edit as image files, never AI-rendered.
+- Toolchain: Google Flow (Veo 3.1 Fast for tests, Veo 3.1 Quality for finals), ElevenLabs for voice and SFX, HyperFrames via the Claude connector for the edit (D19); no editing inside Flow. Real logos are placed in the edit as image files, never AI-rendered.
 - Secrets never go in any file in this repo.

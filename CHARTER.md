@@ -17,7 +17,7 @@ A 30 to 45 second, 16:9 AI-generated brand film that makes the right person book
 - Match the quality bar of the two reference brand films; copy none of their concepts, characters, lines or signature scenes.
 - Piyush does not appear. Original AI characters only; no real-person likeness.
 - Only claims supported by the brand's pages or cited research.
-- Toolchain: Google Flow Veo 3.1 (+ Flow image generation), ElevenLabs, desktop editor.
+- Toolchain: Google Flow Veo 3.1 (+ Flow image generation), ElevenLabs, HyperFrames via the Claude connector for the edit (D19).
 - Token economy: heavy study and secondary research are outsourced to Gemini; this repo stores only the distilled results.
 
 ## Definition of done

@@ -20,6 +20,7 @@
 | D16 | 2026-12-03 | S03-S19 prompts rewritten to the round 2/3 clip rules: negatives first, start mid-action, one line or action, 'holds still, silent'; S06 ellipsis removed; S18 Dheeraj silent (line over S17); 8s takes trimmed | Same failure modes would recur in every shot otherwise | Claude (proposed) |
 | D17 | 2026-12-03 | Combine same-setup shots into single 8s Flow runs: S03+S04, S06+S07+S08, S12a+S12c, S13+S14, S15+S16, S17+S19; remaining runs 19 to 12. Clip rule revised: one camera setup per run, several lines allowed, no action or emotion change inside a line | Every Flow take is 8s whatever the shot length; fewer runs, and voices stay consistent within a take | Ganesh |
 | D18 | 2026-12-03 | Studio shots with staging (RUN A, B, D, E; F optional) use a first frame: approved Flow still, then Frames to Video. RUN B split into B1 (S06 + S08 tail) and B2 (S07). One still (FD) serves RUN D and E | QC round 4: set drift and ignored poses | Ganesh |
+| D19 | 2026-12-03 | Edit, sound and assembly happen in HyperFrames through the Claude connector, not in Flow and not a desktop editor; Ganesh uploads the ElevenLabs audio | Flow editing spends credits | Ganesh |
 
 ## Open questions
 - Q1: Are brand assets (logo, fonts, colours) available for the end card?
@@ -32,3 +33,4 @@
 - Q7: Deep research prompt targeted the summit; refocus addendum needed for AI ad creation audience?
 - Q8: CLOSED: fictional (D12)
 - Q9: CLOSED: S09 to camera is fine (Ganesh, 2026-12-03)
+- Q10: Veo watermark on every clip: hide with a punch-in in the edit, or re-render finals on a tier without it?
