@@ -32,4 +32,4 @@ Updated: 2026-12-03
 - S01 approved (0.60-2.40s), S02 approved (round 2), S09 approved pending listen (2.75-6.40s), S01i needs regen. See docs/qc/2026-12-03_round3.md.
 
 ## Next single action
-Ganesh regenerates S01i (round 3 prompt), listens to S01 and S09, then generates S03-S19 on Veo 3.1 Fast with the D16 prompts (S12a-c first) and uploads the mp4s for av_qc.py round 4.
+Ganesh runs the D17 generation queue at the top of docs/prompts/flow/01-shots.md (12 runs, Paris first, S01i regen), listens to S01 and S09, and uploads the mp4s for av_qc.py round 4.

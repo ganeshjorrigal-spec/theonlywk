@@ -18,6 +18,7 @@
 | D14 | 2026-12-02 | Hybrid sync approach: Veo lip-sync only for short single lines (one line or one action per clip); long or off-screen lines carried by cutaways and L-cuts over ElevenLabs audio; hook split into S01 + S01i phone insert + S02 reaction | QC round 2 (docs/qc/2026-12-02_round2.md) | Claude (proposed) |
 | D15 | 2026-12-03 | S01 take approved with phone at ear; S01i stays phone-flat on speaker, the cut implies the switch | Round 3 QC: best performance so far, continuity reads | Claude (proposed) |
 | D16 | 2026-12-03 | S03-S19 prompts rewritten to the round 2/3 clip rules: negatives first, start mid-action, one line or action, 'holds still, silent'; S06 ellipsis removed; S18 Dheeraj silent (line over S17); 8s takes trimmed | Same failure modes would recur in every shot otherwise | Claude (proposed) |
+| D17 | 2026-12-03 | Combine same-setup shots into single 8s Flow runs: S03+S04, S06+S07+S08, S12a+S12c, S13+S14, S15+S16, S17+S19; remaining runs 19 to 12. Clip rule revised: one camera setup per run, several lines allowed, no action or emotion change inside a line | Every Flow take is 8s whatever the shot length; fewer runs, and voices stay consistent within a take | Ganesh |
 
 ## Open questions
 - Q1: Are brand assets (logo, fonts, colours) available for the end card?
