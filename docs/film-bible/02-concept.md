@@ -36,6 +36,7 @@ This is a deadpan desi comedy in the tradition of the best Indian ad films: real
 | **AI actor** (in the Paris ad) | Original, glamorous man or woman (our invention) | Black tuxedo or evening gown | none |
 | Dog | Indie or beagle in a party hat | Party hat | Bark |
 
+**The shoot:** the studio is set for a SAANJH perfume ad starring Dheeraj; his life-size cardboard standee (tux, holding the bottle) is on set from shot 1, so the audience knows who cancelled. Sunny later makes the same SAANJH ad without him.
 **Location:** a small rented shoot studio in Andheri, Mumbai: white cyclorama, softboxes, ring light, director's chair, production table, idle crew, a window wall for the time-skip.
 **Fictional product in the Paris ad:** "SAANJH", a luxury perfume (name to be checked so it isn't a real brand).
 
@@ -45,11 +46,11 @@ Camera is **static** unless stated otherwise. Screens never face the lens in Veo
 
 | # | Time | Shot | Action | Dialogue | Sound | Out | AI note |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.0-3.5 | **WS, 0.5x ultra-wide (14mm), low angle** | **HOOK.** Varun in the middle of the studio, phone on speaker held up at his chest, hair standing up; crew idle behind him, the set ready but empty. | **Dheeraj (speaker, phone EQ):** "Bro… aaj shoot cancel kar de… meri bua ke bete ke kutte ka birthday hai." | No music. Studio hum, the phone's speaker crackle. | Cut | Distortion from the wide lens is the visual hook. Dheeraj's line is ElevenLabs, laid in. |
-| 2 | 3.5-5.0 | CU | Varun's face, frozen in disbelief. | Varun: "Kutte ka… *birthday?!*" | | Cut | |
-| 3 | 5.0-7.0 | MS | The makeup artist beside a ring light, flat. | Makeup: "Sir, ring light ke pandrah hazaar extra lagenge." | | Cut | One-shot character. |
-| 4 | 7.0-8.5 | MS | The venue manager leans in at the door, waving the AC remote. | Venue: "Do baje ke baad AC band!" | | Cut | One-shot character. |
-| 5 | 8.5-9.5 | Insert | The AC flap swings shut; a crew member fans himself with a call sheet. | | AC dies with a sad whirr | Cut | 1s cap. |
+| 1 | 0.0-4.5 | **WS, 0.5x ultra-wide (14mm), low angle** | **HOOK.** The studio is set for a SAANJH perfume shoot; a life-size cardboard standee of the star, **Dheeraj** in a tux holding the bottle, dominates the set behind Varun. The phone rings; Varun answers eagerly, beaming at the standee, then freezes as he listens. | **Varun (eager):** "Dheeraj sir! Set ready hai!" **Dheeraj (speaker):** "Bro… aaj shoot cancel kar de. Meri bua ke bete ke kutte ka birthday hai." | No music. Studio hum, ringtone, speaker crackle | Cut | The standee and caller ID establish the star. Varun's face turns only AFTER the line starts. Phone screen ("DHEERAJ ⭐ calling") is composited as a 0.5s flash in the edit. |
+| 2 | 4.5-5.7 | CU | Varun's face, frozen in disbelief. | Varun: "Kutte ka birthday?!" (one breath) | | Cut | No foreground figures. |
+| 3 | 5.7-7.5 | MS | The makeup artist beside a ring light, flat. | Makeup: "Sir, ring light ke pandrah hazaar extra lagenge." | | Cut | One-shot character; quick delivery. |
+| 4 | 7.5-9.0 | MS | The venue manager leans in at the door, waving the AC remote. | Venue: "Do baje ke baad AC band!" | | Cut | One-shot character. |
+| 5 | 9.0-9.5 | Insert | The AC flap swings shut. | | AC dies with a sad whirr | Cut | 0.5s. |
 | 6 | 9.5-13.0 | WS, low angle, **slow push-in** | **BREAKING POINT.** Varun drops to his knees in the middle of the cyclorama and raises his arms to the lights. | Varun: "Bhagwan utha le mujhe… isse achha Excel bhar leta." | **Original** spoof-tragic shehnai and strings swell, comically over the top | Cut | One of two camera moves. |
 | 7 | 13.0-15.0 | MS | Sunny strolls in, crunching chips, and stops beside him. | Sunny: "Bhai, kya hua?" | Chip crunch; the shehnai cuts off mid-note | Cut | Recurring character. |
 | 8 | 15.0-16.0 | MCU | Varun, still kneeling, waves at everything: phone, ring light, AC. | (an exasperated noise) | | L-cut | |

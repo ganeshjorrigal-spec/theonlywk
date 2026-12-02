@@ -14,6 +14,7 @@
 | D10 | 2026-12-02 | Concept v2: merge Ganesh concept ("Main hoon na") with Skit 1 (desi excuse); phone-call callback ending; original AI actor, no clone of the in-story actor | Funnier, specific; avoids consent issue | Ganesh |
 | D11 | 2026-12-02 | Phone actor "Dheeraj": original ElevenLabs voice designed from delivery traits (deadpan, drawn-out, lazy pauses) in the manner Ganesh wants; no real comedian named, cloned or referenced in prompts or credits | Style imitation only, no voice or persona use | Ganesh |
 | D12 | 2026-12-02 | Dheeraj fictional; perfume "SAANJH" approved; runtime 45s; script locked (end-card line may be sharpened after deep research) | Ganesh aligned on all three | Ganesh |
+| D13 | 2026-12-02 | Hook fix: establish Dheeraj as the star before he cancels (cardboard standee on the SAANJH set, Varun answers "Dheeraj sir! Set ready hai!", caller-ID flash); Varun reacts only after the line; S02 line without pause; S09 set in studio. Shots 1-5 retimed; S06 onward unchanged | Ganesh test-clip review: connection not established, horror too early | Ganesh |
 
 ## Open questions
 - Q1: Are brand assets (logo, fonts, colours) available for the end card?

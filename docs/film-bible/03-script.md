@@ -1,14 +1,15 @@
-# Script: "Kutte Ka Birthday" (LOCKED v1, 2026-12-02)
+# Script: "Kutte Ka Birthday" (LOCKED v1.1, 2026-12-02; D13 adds Varun's opening line)
 
 45s · 16:9 · Hinglish · in-world comedy · AI Ad Creation Live by The Only Workshop.
 The shot details are in `02-concept.md`. The end-card line may be sharpened after the deep research (D12); nothing else changes without a decision.
 
 | # | Time | Speaker | Line | Delivery |
 |---|---|---|---|---|
-| 1 | 0.0-3.5 | DHEERAJ (phone speaker) | "Bro… aaj shoot cancel kar de… meri bua ke bete ke kutte ka birthday hai." | Flat, sleepy, long pauses, as if it were obvious |
-| 2 | 3.5-5.0 | VARUN | "Kutte ka… birthday?!" | Disbelief, voice cracking upward |
-| 3 | 5.0-7.0 | MAKEUP ARTIST | "Sir, ring light ke pandrah hazaar extra lagenge." | Matter-of-fact |
-| 4 | 7.0-8.5 | VENUE MANAGER | "Do baje ke baad AC band!" | Shouted from the door |
+| 0 | 0.0-1.2 | VARUN | "Dheeraj sir! Set ready hai!" | Eager, beaming at the standee |
+| 1 | 1.2-4.5 | DHEERAJ (phone speaker) | "Bro… aaj shoot cancel kar de… meri bua ke bete ke kutte ka birthday hai." | Flat, sleepy, long pauses, as if it were obvious |
+| 2 | 4.5-5.7 | VARUN | "Kutte ka birthday?!" | One breath, voice cracking upward on "birthday" |
+| 3 | 5.7-7.5 | MAKEUP ARTIST | "Sir, ring light ke pandrah hazaar extra lagenge." | Matter-of-fact |
+| 4 | 7.5-9.0 | VENUE MANAGER | "Do baje ke baad AC band!" | Shouted from the door |
 | 6 | 9.5-13.0 | VARUN | "Bhagwan utha le mujhe… isse achha Excel bhar leta." | Bollywood tragic, arms to the ceiling |
 | 7 | 13.0-15.0 | SUNNY | "Bhai, kya hua?" | Mouth full, casual |
 | 9 | 16.0-18.5 | SUNNY | "Tension kyun le raha hai? Main hoon na." | Calm, dry, a small smirk |

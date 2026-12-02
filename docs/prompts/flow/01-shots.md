@@ -1,6 +1,7 @@
 # Flow shot prompts: "Kutte Ka Birthday" (Veo 3.1)
 
 ## How to use
+- **Dialogue rule:** never put "…" inside a quoted line, because Veo turns it into a long pause. Say "in one continuous breath" and "within the first half second" when the line has to start immediately.
 - **Model:** Veo 3.1 Fast for test takes, Veo 3.1 Quality for the approved final takes.
 - **Mode:** **Ingredients to Video** with the listed ingredients from `00-assets.md`. For shot 10, use Frames to Video, as marked.
 - **Length:** use the shortest Veo duration that covers the shot (4, 6 or 8s) and trim in the edit.
@@ -11,16 +12,17 @@
 
 ---
 
-### S01 HOOK (ingredients: varun, studio)
+### S01 HOOK (ingredients: varun, standee, studio)
 ```
-Ultra-wide 14mm lens, low angle, static camera, strong wide-angle distortion. A 30-year-old Indian man in a rust-orange overshirt stands in the middle of a white-cyclorama shoot studio holding his phone flat at chest level on speaker, staring at it in horror, hair standing up. Behind him idle crew members slump on apple boxes beside softboxes and a ring light; the set is ready but empty. Flat cool work light. He does not speak. Audio: quiet studio hum, a faint phone speaker crackle. [style block]
+Ultra-wide 14mm lens, low angle, static camera, wide-angle distortion. A white-cyclorama shoot studio set up for a luxury perfume ad: softboxes, a ring light, idle crew on apple boxes, and directly behind the main subject a life-size cardboard standee of a curly-haired actor in a tuxedo holding a perfume bottle. A 30-year-old Indian man in a rust-orange overshirt and lanyard stands in the middle of the set. His phone rings; he answers it on speaker, beaming with excitement and glancing proudly at the standee, and says brightly in Hindi in one quick breath: "Dheeraj sir! Set ready hai!" Then he listens and his smile slowly freezes and drains away over the next three seconds until he looks stunned. Flat cool work light. Audio: studio hum, ringtone, his line, then silence while he listens. [style block]
 ```
-Dheeraj's line is laid in from ElevenLabs.
+Generate at 6s. Dheeraj's line is laid in from ElevenLabs over the listening part. The caller-ID flash ("DHEERAJ ⭐ calling") is composited in the edit.
 
 ### S02 (ingredients: varun, studio)
 ```
-Close-up, 85mm, static. The same man's face frozen in disbelief, eyes wide, then he blurts in Hindi with his voice cracking upward: "Kutte ka... birthday?!" Studio softly blurred behind. [style block]
+Close-up, 85mm, static. Only one person in frame, no foreground figures or shoulders. The man in the rust-orange overshirt is frozen in disbelief, eyes wide. Within the first half second he blurts in Hindi in ONE fast continuous breath, with no pause between the words, his voice cracking upward on the last word: "Kutte ka birthday?!" Studio softly blurred behind. [style block]
 ```
+Generate at 4s. No ellipsis in the line: an ellipsis ("…") in the quoted dialogue makes Veo insert a long pause.
 
 ### S03 (ingredients: makeup, studio)
 ```
@@ -55,8 +57,9 @@ Medium close-up, 50mm, static. Still kneeling, the man in the rust-orange oversh
 
 ### S09 TURN (ingredients: sunny, studio)
 ```
-Close-up, 85mm, static. The calm man in the grey hoodie and round glasses pops a chip into his mouth, chews, and says slowly with a small smirk in Hindi: "Tension kyun le raha hai? Main hoon na." [style block]
+Close-up, 85mm, static. Background: the same white-cyclorama shoot studio with softboxes, softly blurred; not a home. The calm man in the grey hoodie and round glasses is already chewing as the shot begins. Within the first half second, without any pause, he says slowly and dryly with a small smirk in Hindi: "Tension kyun le raha hai? Main hoon na." Then he pops another chip in. [style block]
 ```
+Generate at 4s. Any silence before the line gets trimmed in the edit.
 
 ### S10 TIME-SKIP (Frames to Video; first frame = an approved still of this framing)
 Generate a first-frame still from A8 with Varun asleep in the director's chair and Sunny at the production table, then:

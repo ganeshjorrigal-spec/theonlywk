@@ -54,6 +54,12 @@ Wide shot of a small rented photo and video shoot studio in Mumbai: white infini
 A small Indian apartment living room decorated for a dog's birthday: balloons, a paper banner with no readable text, a small cake with one candle, an indie dog with a paper party hat sitting on the sofa. Warm home lighting. [shared style line]
 ```
 
+## A10 DHEERAJ STANDEE (ingredient: `standee`) — generate AFTER A3 and A7, using `dheeraj` + `saanjh_bottle` as references
+```
+A life-size printed cardboard standee of a 26-year-old Indian man with voluminous black curly hair and a confident smirk, wearing a black velvet tuxedo and holding a saffron-amber faceted perfume bottle near his chest; glossy printed finish with a visible cardboard edge and a fold-out stand at the back, standing on a white studio floor. Face matches the reference. No text on the standee. [shared style line]
+```
+It establishes Dheeraj as the star of the SAANJH shoot, so the audience knows who is cancelling.
+
 ---
 
 ## Voices (ElevenLabs, Voice Design)
