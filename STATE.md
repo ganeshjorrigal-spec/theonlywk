@@ -29,9 +29,7 @@ Updated: 2026-12-03
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next si## QC status
-- Approved: S01, S02, S09, S05, RUN C, S12b, RUN A, RUN B1, RUN B2, RUN D, RUN E (punch-in hides a burned-in subtitle). Trims in docs/qc/2026-12-03_round5.md and round 3/4.
-- Left: S01i, S10, S11, RUN F, S18.
-- Edit: HyperFrames via the Claude connector (D19).
+- All shots in; S11 "Dekh" not generated (edit skips it). Edit v1 rendered: 59.2s, 1920x1080, 24 fps, -14.2 LUFS, peak -1.2 dB. Cut list and adjustments: docs/film-bible/06-edit.md; source: edit/build.py.
 
 ## Next single action
-Ganesh generates S01i, S10, S11, RUN F, S18 and uploads them with the chosen ElevenLabs audio; Claude QCs, then builds the HyperFrames edit.
+Ganesh watches v1 and gives notes (timing, levels, any line to trim); Claude revises edit/build.py and re-renders. Open: whether to make a 45s cut-down later.

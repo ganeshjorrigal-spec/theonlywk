@@ -75,7 +75,7 @@ Acceptance: every shot has an approved take; prompts used are stored.
 Reviewed by: —
 
 ## M7 Post-production
-Status: NOT STARTED
+Status: IN PROGRESS (v1 rendered 2026-12-03; awaiting Ganesh's notes)
 - M7.1 Assembly and pacing
 - M7.2 Transitions and VFX
 - M7.3 Sound mix (about -14 LUFS), music, SFX
