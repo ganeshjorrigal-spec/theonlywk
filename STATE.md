@@ -1,31 +1,30 @@
 # State (overwritten at every milestone)
 
-Updated: 2026-12-02
+Updated: 2026-12-02 (evening)
 
 ## Built
-- Repo memory system (M0).
-- Gemini prompts: `docs/prompts/01-gemini-reference-film-study.md`, `docs/prompts/02-gemini-deep-research.md`.
+- M0 repo memory system (READY FOR REVIEW).
+- Film A study archived (docs/archive/2026-12-02_gemini-reference-film-study.md) and distilled: 8 warm notes in docs/research/reference-films/ + docs/research/quality-bar.md.
+- Product note: docs/research/brand/2026-12-02_ai-ad-creation-workshop.md.
+- Concept + storyboard v1 "Main Hoon Na": docs/film-bible/02-concept.md (45s, 20 shots, Hinglish agency comedy).
 
 ## In flight
-- M1: waiting for Ganesh to run both Gemini prompts and drop outputs into `docs/archive/`.
+- Ganesh reviewing concept v1; Gemini deep research running (was briefed for the summit; may need an addendum for AI Ad Creation audience).
 
 ## Not started
-- M2 to M8.
+- M4 script lock, M5 design bible, M6 to M8.
 
-## Known facts (from go.theonlyworkshop.com/school, read 2026-12-02)
-- The Only Workshop: "India's School of Applied AI"; live, practical Zoom workshops; no coding or design skills needed.
-- Proof: 15,000+ trained, 700+ community members, Forbes India feature, teams trained include Cult.fit and J M Baxi Group.
-- Summit 2.0: free seat, ten experts build real AI work live, hosted by Piyush; outcomes: build apps and premium ads, and how to get paid for it; CTA "Claim my free seat" (onlyaisummit.com).
-- No brand film links on the school page; the two reference film links are with Ganesh.
+## Pivot
+- Product is now AI Ad Creation Live (D8). Summit facts kept in history only.
 
 ## Data gaps
-- Reference film links (Ganesh to supply to Gemini).
-- onlyaisummit.com not yet read (speaker list, agenda, visual identity).
-- Brand assets: logo files, fonts, colours.
+- Film B analysis (if a second film exists).
+- Logo file and brand colours.
+- Deep research output.
 
 ## Assumptions in force
-- Summit date is irrelevant (class exercise); the film will not show a date.
-- 30 to 45s, 16:9, Veo 3.1 + ElevenLabs.
+- 45s, 16:9, Veo 3.1 + ElevenLabs; recurring cast of two (Varun, Sunny); callers are one-shot.
+- No "5 hours" brand claim; time-skip shown visually.
 
 ## Next single action
-Ganesh runs Gemini prompt 01 with the two film links and prompt 02 as Deep Research, then saves both outputs as markdown in `docs/archive/` (or pastes them into the new project chat).
+Ganesh answers Q3 to Q7 on the concept; then lock the script (M4) and write character sheets + Flow prompts (M5/M6).

@@ -1,6 +1,7 @@
 # Scratchpad (live instructions; purged each milestone)
 
-- [ ] Run Gemini prompt 01 (reference film study) with the two film links; save output to `docs/archive/2026-12-XX_gemini-reference-film-study.md`
-- [ ] Run Gemini prompt 02 as Deep Research; save output to `docs/archive/2026-12-XX_gemini-deep-research.md`
-- [ ] Share brand assets (logo, fonts, colours) if available
-- [ ] Open a new project chat and paste the resume prompt (see `docs/prompts/00-new-chat-resume.md`)
+- [x] Pivot film to AI Ad Creation workshop using Ganesh's agency "Main hoon na" concept
+- [x] Refine concept and storyboard through the lens of modern Indian ad film directors
+- [ ] Ganesh reviews docs/film-bible/02-concept.md and answers Q3 to Q7
+- [ ] Gemini deep research: save output to docs/archive when ready
+- [ ] Share brand assets (logo, fonts, colours)
