@@ -5,7 +5,8 @@
 - **Dialogue rule:** never put "…" inside a quoted line, because Veo turns it into a long pause. Say "in one continuous breath" and "within the first half second" when the line has to start immediately.
 - **Model:** Veo 3.1 Fast for test takes, Veo 3.1 Quality for the approved final takes.
 - **Mode:** **Ingredients to Video** with the listed ingredients from `00-assets.md`. For shot 10, use Frames to Video, as marked.
-- **Length:** use the shortest Veo duration that covers the shot (4, 6 or 8s) and trim in the edit.
+- **Length:** Flow returns 8s takes (rounds 2 and 3); generate at 8s and trim in the edit.
+- **Voice check:** Veo invents a fresh voice per clip. After all takes are in, listen to Varun and Sunny across their shots; if a voice drifts, run that clip's audio through the ElevenLabs Voice Changer with the fallback voice (keeps timing, so sync holds).
 - **Audio:** let Veo generate lip-synced dialogue for Varun and Sunny. Lines marked [ElevenLabs] are laid in during the edit, so ask Veo for ambience only on those shots.
 - **Paste this style block at the end of every prompt:**
   `Photoreal Indian ad film, cinema camera, natural skin texture, consistent faces and wardrobe with the reference ingredients, no subtitles, no on-screen text, no logos, no watermark.`
@@ -29,101 +30,104 @@ Round 3 take FAILED (side-on, screen invisible); regenerate with this prompt. Mu
 ```
 Close-up, 85mm, static. Only one person in frame, no foreground figures or shoulders. The man in the rust-orange overshirt is frozen in disbelief, eyes wide. Within the first half second he blurts in Hindi in ONE fast continuous breath, with no pause between the words, his voice cracking upward on the last word: "Kutte ka birthday?!" Behind him, softly out of focus: the white-cyclorama studio with a softbox and a ring light glowing, matching the wide shot; not a plain grey backdrop. [style block]
 ```
-Generate at 4s. No ellipsis in the line: an ellipsis ("…") in the quoted dialogue makes Veo insert a long pause.
+Generate at 8s and trim. No ellipsis in the line: an ellipsis ("…") in the quoted dialogue makes Veo insert a long pause.
 
 ### S03 (ingredients: makeup, studio)
 ```
-Medium shot, 50mm, static. A 35-year-old Indian woman makeup artist in a black apron stands beside a large glowing ring light in a shoot studio and says flatly in Hindi: "Sir, ring light ke pandrah hazaar extra lagenge." Neutral expression, slightly bored. [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium shot, 50mm, static. A 35-year-old Indian woman makeup artist in a black apron stands beside a large glowing ring light in a shoot studio. Within the first half second, in one continuous breath, she says flatly in Hindi: "Sir, ring light ke pandrah hazaar extra lagenge." Neutral, slightly bored. After the line she holds still, silent. [style block]
 ```
+Use the line plus half a second. Round 3 rule pass (v2, 2026-12-03).
 
 ### S04 (ingredients: venue, studio)
 ```
-Medium shot, 50mm, static. A sweaty 52-year-old Indian man with a grey moustache leans in through a studio doorway, waving an AC remote, and shouts in Hindi: "Do baje ke baad AC band!" [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium shot, 50mm, static. A sweaty 52-year-old Indian man with a grey moustache is already leaning in through a studio doorway holding up an AC remote. Within the first half second he shouts in Hindi in one breath: "Do baje ke baad AC band!" Then he holds still, silent. [style block]
 ```
+He starts in the doorway so Veo does not spend seconds walking him in.
 
 ### S05 (ingredients: studio)
 ```
-Insert, static. A wall-mounted split AC unit in a shoot studio: its flap slowly swings shut and its light goes off. In the foreground a crew member fans himself with a sheet of paper. Audio: an AC shutting down with a sad whirr. [style block]
+No captions, no subtitles, no on-screen text of any kind. Insert, static. A wall-mounted split AC unit in a shoot studio: its flap slowly swings shut and its indicator light goes off. In the foreground a crew member fans himself with a blank sheet of paper. No dialogue, no voices. Audio: room tone only. [style block]
 ```
+Mute the clip; lay in the ElevenLabs AC-shutdown SFX.
 
 ### S06 BREAKING POINT (ingredients: varun, studio)
 ```
-Wide shot, 24mm, low angle, slow push-in. In the middle of the white cyclorama, the man in the rust-orange overshirt drops to his knees and throws both arms up toward the studio lights like a tragic Bollywood hero, crying out in Hindi: "Bhagwan utha le mujhe... isse achha Excel bhar leta." Comic melodrama, idle crew watching. Audio: his voice only, studio reverb. [style block]
+No captions, no subtitles, no on-screen text of any kind. Wide shot, 24mm, low angle, slow push-in. In the middle of the white cyclorama the man in the rust-orange overshirt is already on his knees with both arms thrown up toward the studio lights like a tragic Bollywood hero. Within the first half second he cries out in Hindi: "Bhagwan utha le mujhe," then one short dramatic beat, then: "isse achha Excel bhar leta." Comic melodrama; the idle crew stay still. After the line he stays frozen, arms up, silent. Audio: his voice only, studio reverb. [style block]
 ```
-Lay the spoof shehnai in during the edit.
+Starts already kneeling (one action per clip). Ellipsis removed from the quoted line; the beat is written in words. Lay the spoof shehnai in the edit.
 
 ### S07 (ingredients: sunny, varun, studio)
 ```
-Medium shot, 35mm, static. The kneeling man in the rust-orange overshirt stays frozen with his arms up. A calm 30-year-old Indian man in a grey hoodie and round glasses strolls into frame from the left, crunching chips from an unbranded yellow packet, stops beside him and asks casually in Hindi with his mouth full: "Bhai, kya hua?" Audio: loud chip crunch. [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium shot, 35mm, static. The kneeling man in the rust-orange overshirt stays frozen with his arms up. Standing beside him is a calm 30-year-old Indian man in a grey hoodie and round glasses, an unbranded yellow chips packet in one hand, mouth full. Within the first half second he asks casually in Hindi in one breath: "Bhai, kya hua?" Then both hold still, silent. [style block]
 ```
+Sunny is already in frame (no walk-in). The crunch comes from the ElevenLabs SFX, cut with the shehnai.
 
 ### S08 (ingredients: varun, studio)
 ```
-Medium close-up, 50mm, static. Still kneeling, the man in the rust-orange overshirt waves his arms frantically around at the ring light, the phone and the AC, making an exasperated noise without words. [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium close-up, 50mm, static. Still kneeling, the man in the rust-orange overshirt waves his arms frantically around at the ring light and the air conditioner, letting out one frustrated groan with no words. He does not speak. [style block]
 ```
-
-### S09 TURN (ingredients: sunny, studio)
-```
-No captions, no subtitles, no on-screen text of any kind. Close-up, 85mm, static. Background: the white-cyclorama shoot studio with a softbox, softly blurred. The calm man in the grey hoodie and round glasses holds an unbranded yellow chips packet still at chest height; his mouth is closed and he is not chewing. Within the first half second he says dryly in Hindi: "Tension kyun le raha hai?" then a one-beat pause, then slowly, with a small smirk: "Main hoon na." After the line he gives a tiny confident nod and holds still, silent. He does not eat during the line. [style block]
-```
-Round 3 take APPROVED pending Ganesh's listen: use 2.75-6.40s. Grade the grey backdrop to match the cyc.
+If Veo adds words, mute the clip and keep the L-cut of Sunny's S09 line over it.
 
 ### S10 TIME-SKIP (Frames to Video; first frame = an approved still of this framing)
 Generate a first-frame still from A8 with Varun asleep in the director's chair and Sunny at the production table, then:
 ```
-Locked-off wide shot, 24mm, completely static camera. Time-lapse inside the studio: through the tall windows daylight fades to dusk and then to a night city skyline; a man in a rust-orange overshirt sleeps slumped in a director's chair; a man in a grey hoodie and round glasses types rapidly at the production table, laptop screen facing away from camera; empty chip packets pile up on the table. Lighting shifts from cool day to warm desk-lamp night. Audio: fast keyboard tapping. [style block]
+No captions, no subtitles, no on-screen text of any kind. No dialogue. Locked-off wide shot, 24mm, completely static camera. Time-lapse inside the studio: through the tall windows daylight fades to dusk and then to a night city skyline; a man in a rust-orange overshirt sleeps slumped in a director's chair; a man in a grey hoodie and round glasses types rapidly at the production table, laptop screen facing away from camera; empty chip packets pile up on the table. Lighting shifts from cool day to warm desk-lamp night. Audio: fast keyboard tapping. [style block]
 ```
 If the time-lapse morphs, generate it as 3 separate clips (day, dusk, night) with identical framing and dissolve between them.
 
 ### S11 (ingredients: sunny, varun, studio, night)
 ```
-Medium close-up, 50mm, static, night, warm desk lamp. The man in the grey hoodie spins the laptop around toward the man in the rust-orange overshirt, who is waking up groggy in the director's chair; the screen faces away from camera. He says quietly in Hindi: "Dekh." Audio: a soft laptop chime. [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium close-up, 50mm, static, night, warm desk lamp. The man in the rust-orange overshirt sits groggy in a director's chair. The man in the grey hoodie and round glasses has already turned a laptop toward him, its screen facing away from camera. Within the first half second he says quietly in Hindi: "Dekh." Then both hold still, silent. [style block]
 ```
+Lay in the laptop chime from ElevenLabs.
 
 ### S12a / S12b / S12c PARIS AD (ingredients: saanjh_model, saanjh_bottle)
 ```
-12a: Luxury fragrance commercial. Golden-hour Paris rooftops of Haussmann buildings, no Eiffel Tower. An elegant South Asian man in a black velvet tuxedo steps onto a wrought-iron balcony, warm backlight, slow dolly-in, shallow depth of field. No dialogue. [style block]
-12b: Macro product shot: a saffron-amber faceted glass perfume bottle with a matte black cap on black marble, a fine mist sprays upward in slow motion, catching golden backlight. [style block]
-12c: Slow-motion medium close-up: the man in the tuxedo turns to camera with a slight confident smile, Paris rooftops glowing behind him at golden hour, lens flare. [style block]
+12a: No captions, no subtitles, no on-screen text of any kind. No dialogue, no voices. Luxury fragrance commercial. Golden-hour Paris rooftops of Haussmann buildings, no Eiffel Tower. An elegant South Asian man in a black velvet tuxedo steps onto a wrought-iron balcony, warm backlight, slow dolly-in, shallow depth of field. [style block]
+12b: No captions, no subtitles, no on-screen text of any kind. No label text on the bottle. Macro product shot: a saffron-amber faceted glass perfume bottle with a matte black cap on black marble; a fine mist sprays upward in slow motion, catching golden backlight. No dialogue. [style block]
+12c: No captions, no subtitles, no on-screen text of any kind. No dialogue. Slow-motion medium close-up: the man in the tuxedo turns to camera with a slight confident smile, Paris rooftops glowing behind him at golden hour, lens flare. [style block]
 ```
-Composite these inside the laptop screen in the edit, then go full screen.
+Composite these inside the laptop screen in the edit, then go full screen. Mute all three; the music carries them.
 
 ### S13 (ingredients: varun, studio, night)
 ```
-Medium close-up, 50mm, static, night, warm lamp light. The man in the rust-orange overshirt stares at an unseen laptop screen, stunned, and says in Hindi: "Bina actor ke? Paris?!" [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium close-up, 50mm, static, night, warm lamp light. The man in the rust-orange overshirt is already staring stunned at an unseen laptop screen. Within the first half second he says in Hindi in one breath: "Bina actor ke? Paris?!" Then he holds still, mouth open, silent. [style block]
 ```
 
 ### S14 (ingredients: sunny, studio, night)
 ```
-Medium close-up, 50mm, static, night. The man in the grey hoodie and round glasses chews a chip and says deadpan in Hindi: "Actor birthday pe gaya. Ad Paris gaya." [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium close-up, 50mm, static, night. The man in the grey hoodie and round glasses has just swallowed; mouth empty, chips packet still at chest height. Within the first half second he says deadpan in Hindi: "Actor birthday pe gaya. Ad Paris gaya." Only after the line does he pop a chip into his mouth, then holds still, silent. [style block]
 ```
+Chewing during the line split it in S09 round 2, so the chip comes after. Trim before the chip if the line ends cleanly.
 
 ### S15 (ingredients: varun, studio, night)
 ```
-Tight medium close-up, 85mm, static, night. The man in the rust-orange overshirt leans toward camera-left and whispers in awe in Hindi: "Bhai tu kaunsa kala jaadu seekh ke aaya hai?" [style block]
+No captions, no subtitles, no on-screen text of any kind. Tight medium close-up, 85mm, static, night. The man in the rust-orange overshirt leans toward camera-left. Within the first half second he whispers in awe in Hindi, in one breath: "Bhai tu kaunsa kala jaadu seekh ke aaya hai?" Then he holds still, silent. [style block]
 ```
 
 ### S16 BRAND (ingredients: sunny, studio, night)
 ```
-Medium close-up, 50mm, static, night. The man in the grey hoodie and round glasses, deadpan, says clearly in Hindi-English: "Kala jaadu nahi. The Only Workshop. AI Ad Creation. Sunday ko." [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium close-up, 50mm, static, night. The man in the grey hoodie and round glasses looks at camera, deadpan. Within the first half second he says clearly in Hindi-English, with a short beat at each full stop: "Kala jaadu nahi. The Only Workshop. AI Ad Creation. Sunday ko." Then he holds still, silent. [style block]
 ```
-Check that "The Only Workshop" is pronounced clearly. If it isn't, re-voice the line with Sunny's ElevenLabs fallback voice.
+Check "The Only Workshop" is pronounced clearly and that no brand text appears on screen. If either fails, re-voice with the SUNNY fallback voice and keep the picture.
 
 ### S17 (ingredients: varun, studio, night)
 ```
-Medium close-up, 50mm, static, night. The phone on the table lights up and rings; the man in the rust-orange overshirt picks it up and holds it flat on speaker, listening. He does not speak. Audio: ringtone, then phone speaker crackle. [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium close-up, 50mm, static, night. The man in the rust-orange overshirt holds his phone flat on speaker in front of his chest, the screen lit, listening. He does not speak; his mouth stays closed. No voices. Audio: room tone only. [style block]
 ```
-Dheeraj's line is laid in from ElevenLabs.
+Ringtone, speaker crackle and Dheeraj's line 17 are laid in from ElevenLabs. Phone flat on speaker matches S01i.
 
 ### S18 (ingredients: dheeraj, dog_party)
 ```
-Medium shot, 35mm, static. In a living room decorated for a dog's birthday, a slim 26-year-old Indian man with voluminous black curly hair, a red-and-black buffalo-check flannel shirt and a paper party hat holds a phone to his ear with a sleepy deadpan face; beside him on the sofa an indie dog in a party hat sits next to a small cake with one candle. The dog barks once. [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium shot, 35mm, static. In a living room decorated for a dog's birthday, a slim 26-year-old Indian man with voluminous black curly hair, a red-and-black buffalo-check flannel shirt and a paper party hat holds a phone to his ear with a sleepy deadpan face, mouth closed; he does not speak. Beside him on the sofa an indie dog in a party hat sits next to a small cake with one candle. The dog barks once. No voices. [style block]
 ```
+A silent reveal: his line plays over S17, so no lip-sync is needed here. Check his face matches the standee in S01.
 
 ### S19 (ingredients: varun, studio, night)
 ```
-Medium close-up, 50mm, static, night. The man in the rust-orange overshirt glances at the laptop, breaks into a wide relieved grin, and says into the phone in Hindi: "Rehne de. Kutte ko wish kar dena." [style block]
+No captions, no subtitles, no on-screen text of any kind. Medium close-up, 50mm, static, night. The man in the rust-orange overshirt already has a wide, relieved grin and his phone to his mouth. Within the first half second he says into the phone in Hindi in one breath: "Rehne de. Kutte ko wish kar dena." Then he holds still, grinning, silent. [style block]
 ```
+Starts already grinning (no emotion change in the clip).
 
 ### S20 END CARD
 Built in the editor, not Veo: a light background, the real The Only Workshop logo file, and the end-card text from `03-script.md`. VO from ElevenLabs.

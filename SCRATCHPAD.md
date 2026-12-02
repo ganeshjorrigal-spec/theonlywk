@@ -23,4 +23,5 @@
 - [x] QC round 3: run av_qc.py on S01, S01i, S09; pass/fail with timestamps; fix prompts; log and push
 - [ ] Regenerate S01i with the round 3 prompt (high angle, screen visible)
 - [ ] Ganesh listens to S01 (0.60-2.40) and S09 (2.75-6.40) and confirms the words
-- [ ] Ganesh decides S09 eyeline: to camera or to Varun
+- [x] Ganesh decides S09 eyeline: to camera (fine)
+- [x] Review S03-S19 prompts against round 2/3 rules; rewrite (D16)
