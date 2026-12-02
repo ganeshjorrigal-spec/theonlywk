@@ -6,7 +6,7 @@ Updated: 2026-12-02 (evening)
 - M0 repo memory system (READY FOR REVIEW).
 - Film A study archived (docs/archive/2026-12-02_gemini-reference-film-study.md) and distilled: 8 warm notes in docs/research/reference-films/ + docs/research/quality-bar.md.
 - Product note: docs/research/brand/2026-12-02_ai-ad-creation-workshop.md.
-- Concept + storyboard v1 "Main Hoon Na": docs/film-bible/02-concept.md (45s, 20 shots, Hinglish agency comedy).
+- Concept + storyboard v2 "Kutte Ka Birthday": docs/film-bible/02-concept.md (45s, 20 shots, studio comedy; v1 in git history).
 
 ## In flight
 - Ganesh reviewing concept v1; Gemini deep research running (was briefed for the summit; may need an addendum for AI Ad Creation audience).
@@ -23,8 +23,8 @@ Updated: 2026-12-02 (evening)
 - Deep research output.
 
 ## Assumptions in force
-- 45s, 16:9, Veo 3.1 + ElevenLabs; recurring cast of two (Varun, Sunny); callers are one-shot.
+- 45s, 16:9, Veo 3.1 + ElevenLabs; recurring cast of two (Varun, Sunny); Dheeraj, makeup, venue, dog are one-shot; Dheeraj voice is an original ElevenLabs design (D11).
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next single action
-Ganesh answers Q3 to Q7 on the concept; then lock the script (M4) and write character sheets + Flow prompts (M5/M6).
+Ganesh shares the deep research and reviews concept v2 (Q4, Q5, Q8); then lock script (M4), character sheets and Flow prompts (M5/M6).

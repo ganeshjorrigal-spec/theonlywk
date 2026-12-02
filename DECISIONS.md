@@ -11,12 +11,16 @@
 | D7 | 2026-12-02 | Replicate the reference films' quality, never their concept, characters or lines | Originality | Ganesh |
 | D8 | 2026-12-02 | Pivot: film promotes AI Ad Creation Live workshop, not Only AI Summit 2.0 | Brief changed | Ganesh |
 | D9 | 2026-12-02 | Base concept: agency coordinator whose shoot collapses; friend says "Main hoon na" and makes the ad with AI, learnt at The Only Workshop | Ganesh's concept; refined in docs/film-bible/02-concept.md | Ganesh |
+| D10 | 2026-12-02 | Concept v2: merge Ganesh concept ("Main hoon na") with Skit 1 (desi excuse); phone-call callback ending; original AI actor, no clone of the in-story actor | Funnier, specific; avoids consent issue | Ganesh |
+| D11 | 2026-12-02 | Phone actor "Dheeraj": original ElevenLabs voice designed from delivery traits (deadpan, drawn-out, lazy pauses) in the manner Ganesh wants; no real comedian named, cloned or referenced in prompts or credits | Style imitation only, no voice or persona use | Ganesh |
 
 ## Open questions
 - Q1: Are brand assets (logo, fonts, colours) available for the end card?
 - Q2: CLOSED (summit no longer the product, D8)
-- Q3: Keep '5 ghante' as spoken line or imply the time? (brand page makes no time claim)
+- Q3: CLOSED: time implied visually, no '5 ghante' line (D10)
+- Q3-old: Keep '5 ghante' as spoken line or imply the time? (brand page makes no time claim)
 - Q4: 45s acceptable, or cut to ~41s?
 - Q5: Fictional film-within-film product 'Aamzy' mango fizz OK?
 - Q6: Only Film A was analysed by Gemini; is there a Film B?
 - Q7: Deep research prompt targeted the summit; refocus addendum needed for AI ad creation audience?
+- Q8: Is Dheeraj fictional (assumed) or a real person?
