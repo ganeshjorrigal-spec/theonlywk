@@ -1,6 +1,6 @@
 # State (overwritten at every milestone)
 
-Updated: 2026-12-02 (evening)
+Updated: 2026-12-03
 
 ## Built
 - M0 repo memory system (READY FOR REVIEW).
@@ -28,5 +28,8 @@ Updated: 2026-12-02 (evening)
 - 45s, 16:9, Veo 3.1 + ElevenLabs; recurring cast of two (Varun, Sunny); Dheeraj, makeup, venue, dog are one-shot; Dheeraj voice is an original ElevenLabs design (D11).
 - No "5 hours" brand claim; time-skip shown visually.
 
+## Next si## QC status
+- S01 approved (0.60-2.40s), S02 approved (round 2), S09 approved pending listen (2.75-6.40s), S01i needs regen. See docs/qc/2026-12-03_round3.md.
+
 ## Next single action
-Ganesh regenerates S01, S01i, S09 with the D14 prompts (docs/prompts/flow/01-shots.md) and uploads the mp4s; Claude runs tools/av_qc.py and reviews against docs/qc/2026-12-02_round2.md. Pending: Ganesh approves D14 (hybrid sync); confirm whether Flow allows 4s clips.
+Ganesh regenerates S01i with the round 3 prompt, listens to S01 and S09, answers Q9 (S09 eyeline); then generate S03-S19 on Veo 3.1 Fast, expecting 8s takes.
