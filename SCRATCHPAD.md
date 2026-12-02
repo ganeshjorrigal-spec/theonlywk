@@ -7,3 +7,6 @@
 - [ ] Share brand assets (logo, fonts, colours)
 - [x] Review Ganesh's Skit 1 (desi excuse) for elements to merge into concept v1
 - [ ] Ganesh approves merged v2 outline; then rewrite docs/film-bible/02-concept.md as v2
+- [x] Ganesh approved merged v2 outline (phone-call button ending)
+- [ ] Ganesh wants the phone "actor" (0-3s) to be Dheeraj Dwivedi, voiced as a mimic of Samay Raina: awaiting clarification (who Dheeraj is; consent; no AI clone of Samay's voice)
+- [ ] Rewrite docs/film-bible/02-concept.md as v2 once the actor-voice question is settled
