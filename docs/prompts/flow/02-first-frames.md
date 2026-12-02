@@ -68,3 +68,12 @@ Check "The Only Workshop" is clear and no brand text appears. If the brand line 
 16:9 medium close-up, 50mm lens, night, warm desk-lamp light, the same studio at night softly blurred behind. The 30-year-old Indian man in a rust-orange overshirt and black lanyard sits at the production table holding his phone flat on speaker in front of his chest, screen lit and blank, listening with a tired face, mouth closed. [shared style line]
 ```
 Video: use the RUN F prompt in `01-shots.md` unchanged.
+
+### FS11 still: "Dekh" (ingredients: studio, varun, sunny)
+```
+16:9 medium two-shot, 50mm lens, night, the same studio lit by a warm desk lamp, night skyline in the tall windows behind. Left: the 30-year-old Indian man in a rust-orange overshirt and black lanyard slumped in a canvas director's chair, just woken, groggy, hair messier, mouth closed. Right: the calm man with round glasses and a grey hoodie at the production table, holding an open laptop turned toward the man in the chair, the laptop screen facing away from camera, mouth closed. Empty chip packets on the table. [shared style line]
+```
+### S11 video (Frames to Video from FS11)
+```
+No captions, no subtitles, no on-screen text of any kind. Static camera. Within the first half second the man in the grey hoodie says quietly in Hindi: "Dekh." The man in the chair blinks and leans toward the laptop. Then both hold still, silent. [style block]
+```

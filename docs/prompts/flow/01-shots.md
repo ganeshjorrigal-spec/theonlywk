@@ -19,7 +19,7 @@ Approved (see docs/qc): S01, S02, S09, S05, RUN C, S12b, RUN A, RUN B1, RUN B2, 
 Left to generate:
 1. S01i (regen, high angle; plain Ingredients to Video is fine, no people)
 2. S10 time-skip (Frames to Video from an A8 still with Varun asleep and Sunny typing)
-3. S11 (use a first frame: FD still with Varun asleep in the chair, or a new night still)
+3. S11 from the FS11 still in 02-first-frames.md
 4. RUN F (S17+S19) from the FF still in 02-first-frames.md
 5. S18 Dheeraj + dog (Ingredients to Video; check face vs the standee)
 
