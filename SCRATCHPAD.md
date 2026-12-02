@@ -17,4 +17,5 @@
 - [ ] Ganesh picks VO, SFX and music takes; check music for vocals; regenerate groove 2nd take if wanted
 - [x] Ganesh picks the takes for Dheeraj lines 1 and 17 (take 1 default)
 - [ ] Download chosen audio from the ElevenLabs flow into a local 'audio' folder
-- [ ] Generate A10 standee; regenerate S01 (6s), S02 (4s), S09 (4s) on Veo 3.1 Fast
+- [x] Generate A10 standee; regenerate S01 (6s), S02 (4s), S09 (4s) on Veo 3.1 Fast
+- [ ] Generate S03-S19 on Veo 3.1 Fast (S12a-c first); send for review
