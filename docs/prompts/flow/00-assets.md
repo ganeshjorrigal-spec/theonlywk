@@ -60,7 +60,7 @@ A small Indian apartment living room decorated for a dog's birthday: balloons, a
 
 | Voice | Description to paste | Lines |
 |---|---|---|
-| DHEERAJ | Young Indian man, mid-20s, Hindi-English speaker. Low energy, flat deadpan delivery, slightly nasal, drawn-out vowels, long lazy pauses in the middle of sentences, says absurd things calmly as if they were obvious. Relaxed, sleepy, dry. | Script lines 1 and 17. Add a phone-speaker EQ in the edit. |
+| DHEERAJ | Young Indian male actor and stand-up comedian, mid-20s, Hindi-English. Confident and commanding with real authority, like a performer who owns the stage. Laid-back, dry deadpan humour, but expressive and natural: lively rises and falls in pitch, playful drawn-out words, a smirk in the voice, natural breaths and comic timing pauses. Never robotic or monotonous. | Script lines 1 and 17. Add a phone-speaker EQ in the edit. |
 | VO | Warm, confident Indian voice (male or female), 30s, friendly smile in the voice, clear Hinglish, measured pace. | Line 20 |
 | Fallbacks: VARUN / SUNNY | VARUN: 30-year-old Indian man, fast, high-strung, Mumbai Hinglish, voice cracks when panicking. SUNNY: 30-year-old Indian man, slow, low, dry, unbothered. | Only if Veo lip-sync fails |
 
