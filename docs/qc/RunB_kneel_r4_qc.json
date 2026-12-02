@@ -1,0 +1,35 @@
+{
+ "clip": "RunB_kneel",
+ "duration_s": 7.94,
+ "speech_segments_s": [
+  [
+   0.0,
+   1.38
+  ],
+  [
+   2.28,
+   3.78
+  ],
+  [
+   4.02,
+   7.59
+  ]
+ ],
+ "first_word_s": 0.0,
+ "last_word_s": 7.59,
+ "pauses_s": [
+  [
+   1.38,
+   2.28,
+   0.9
+  ],
+  [
+   3.78,
+   4.02,
+   0.24
+  ]
+ ],
+ "face_found_frames_pct": 99.5,
+ "lipsync_best_lag_s": 0.0,
+ "lipsync_corr": 0.09
+}
