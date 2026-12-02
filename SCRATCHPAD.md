@@ -19,3 +19,4 @@
 - [ ] Download chosen audio from the ElevenLabs flow into a local 'audio' folder
 - [x] Generate A10 standee; regenerate S01 (6s), S02 (4s), S09 (4s) on Veo 3.1 Fast
 - [ ] Generate S03-S19 on Veo 3.1 Fast (S12a-c first); send for review
+- [ ] Ganesh uploads S01, S02, S09 mp4s for multi-track QC; decides on audio-first workflow
