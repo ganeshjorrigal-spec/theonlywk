@@ -29,7 +29,7 @@ Updated: 2026-12-03
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next si## QC status
-- All shots in; S11 "Dekh" not generated (edit skips it). Edit v1 rendered: 59.2s, 1920x1080, 24 fps, -14.2 LUFS, peak -1.2 dB. Cut list and adjustments: docs/film-bible/06-edit.md; source: edit/build.py.
+- Edit v2 rendered (61.0s, -14.2 LUFS) with all seven regens from the v1 notes; QC in docs/qc/2026-12-03_round6.md; changes in docs/film-bible/06-edit.md.
 
 ## Next single action
-Ganesh regenerates the 7 shots in docs/prompts/flow/03-regen-v1-notes.md and picks the new VO take; Claude QCs, applies the edit fixes and renders v2.
+Ganesh watches v2 and checks by ear: "set ready hai", "AC bund", "Data Entry", "kaala jaadu", "Ad"; sends notes or approves. Then optional: Veo 3.1 Quality finals and/or a 45s cut-down.

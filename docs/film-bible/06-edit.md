@@ -33,3 +33,13 @@ About 59s (Ganesh chose "keep everything" on 2026-12-03, over the 30-45s brief).
 - Dheeraj lines: band-pass 280-3600 Hz + compression for a phone speaker.
 - Levels: each Veo segment set to about -19 LUFS before the master; groove ducked to about -30 under dialogue; final loudness master to -14 LUFS / -1.5 dBTP (ffmpeg loudnorm, the one bake).
 - Known leftovers: Apple-style logos on the crew's apple boxes in S01 (Veo invented them; small, background); S05 crew member is a different person from the S01 crew.
+
+## v2 (2026-12-03, after Ganesh's v1 notes; D21)
+61.0s, -14.2 LUFS, peak -1.2 dBFS. Changes from v1:
+- Hook: Varun now says "Dheeraj sir, set ready hai!" (S01 v2); Dheeraj's line starts 0.15s after, on the phone shot; the caller-ID screen (ticking timer, re-tracked over 6s) stays up for his whole line; S02 v2 ridicule reaction follows.
+- RUN A v2 ("AC bund"): split around the manager's walk-in, second half punched in 1.6x on him.
+- S05 v2: realistic AC; indicator light off at 4.06s; louver does not close.
+- RUN B1 v2: "is se achha Data Entry ka job kar leta"; S08 from its arm-waving tail.
+- RUN D v2 and RUN E v2: one-breath "Bina actor ke Paris?!"; "kaala jaadu" lines.
+- End VO v2 (Ganesh's pick, "Add" spelling).
+Shot timings are in edit/build.py (v1 list kept in git history).

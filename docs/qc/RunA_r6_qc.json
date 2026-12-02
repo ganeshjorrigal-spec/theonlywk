@@ -1,0 +1,26 @@
+{
+ "clip": "RunA",
+ "duration_s": 10.03,
+ "speech_segments_s": [
+  [
+   0.18,
+   4.14
+  ],
+  [
+   4.71,
+   6.66
+  ]
+ ],
+ "first_word_s": 0.18,
+ "last_word_s": 6.66,
+ "pauses_s": [
+  [
+   4.14,
+   4.71,
+   0.57
+  ]
+ ],
+ "face_found_frames_pct": 99.6,
+ "lipsync_best_lag_s": 0.042,
+ "lipsync_corr": 0.34
+}

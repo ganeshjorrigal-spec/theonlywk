@@ -32,7 +32,9 @@
 - [ ] Ganesh listens to first syllables of RUN B1 and RUN D, and all lines in round 5
 - [x] Edit v1 in HyperFrames (full ~59s, punch-ins, real logo)
 - [ ] Ganesh reviews v1 and sends notes
-- [ ] v1 notes (Ganesh, 03:54): long pause before Dheeraj's first word; phone + caller-ID on screen as soon as Dheeraj speaks (not Varun's face); S02 "Kutte ka birthday?!" should be ridicule, not shock; venue manager "AC bund" (बंद), not "band"; S05 AC flap unrealistically big; S06 line becomes "Is se achha Data Entry ka job kar leta"; RUN D pauses ("Bina actor ke ... Paris", Sunny's reply) smoother; "kala" pronunciation in RUN E (both speakers); VO "Ad" said "ud", must be "ad" as in "mad"
+- [x] v1 notes (Ganesh, 03:54): long pause before Dheeraj's first word; phone + caller-ID on screen as soon as Dheeraj speaks (not Varun's face); S02 "Kutte ka birthday?!" should be ridicule, not shock; venue manager "AC bund" (बंद), not "band"; S05 AC flap unrealistically big; S06 line becomes "Is se achha Data Entry ka job kar leta"; RUN D pauses ("Bina actor ke ... Paris", Sunny's reply) smoother; "kala" pronunciation in RUN E (both speakers); VO "Ad" said "ud", must be "ad" as in "mad"
 - [x] ElevenLabs VO regen started (node 0uNfc2LaofYeOtTEGf97, 2 takes); Flow prompts in docs/prompts/flow/03-regen-v1-notes.md
-- [ ] Ganesh picks a VO take and saves it to the sound folder as S20_vo_endcard_v2.mp3
-- [ ] Ganesh regenerates the 7 shots in 03-regen-v1-notes.md and uploads them
+- [x] Ganesh picks a VO take and saves it to the sound folder as S20_vo_endcard_v2.mp3
+- [x] Ganesh regenerates the 7 shots in 03-regen-v1-notes.md and uploads them
+- [x] Edit v2 rendered
+- [ ] Ganesh reviews v2 by ear
