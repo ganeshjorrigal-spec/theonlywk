@@ -29,4 +29,4 @@ Updated: 2026-12-02 (evening)
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next single action
-Ganesh generates assets A1-A9 in Flow and test takes of S01, S02, S09 on Veo 3.1 Fast; shares deep research when ready.
+Ganesh regenerates S01, S01i, S09 with the D14 prompts (docs/prompts/flow/01-shots.md) and uploads the mp4s; Claude runs tools/av_qc.py and reviews against docs/qc/2026-12-02_round2.md. Pending: Ganesh approves D14 (hybrid sync); confirm whether Flow allows 4s clips.
