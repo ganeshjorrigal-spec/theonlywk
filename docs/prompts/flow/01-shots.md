@@ -20,7 +20,7 @@ Generate at 6s. Dheeraj's line is laid in from ElevenLabs over the listening par
 
 ### S02 (ingredients: varun, studio)
 ```
-Close-up, 85mm, static. Only one person in frame, no foreground figures or shoulders. The man in the rust-orange overshirt is frozen in disbelief, eyes wide. Within the first half second he blurts in Hindi in ONE fast continuous breath, with no pause between the words, his voice cracking upward on the last word: "Kutte ka birthday?!" Studio softly blurred behind. [style block]
+Close-up, 85mm, static. Only one person in frame, no foreground figures or shoulders. The man in the rust-orange overshirt is frozen in disbelief, eyes wide. Within the first half second he blurts in Hindi in ONE fast continuous breath, with no pause between the words, his voice cracking upward on the last word: "Kutte ka birthday?!" Behind him, softly out of focus: the white-cyclorama studio with a softbox and a ring light glowing, matching the wide shot; not a plain grey backdrop. [style block]
 ```
 Generate at 4s. No ellipsis in the line: an ellipsis ("…") in the quoted dialogue makes Veo insert a long pause.
 
