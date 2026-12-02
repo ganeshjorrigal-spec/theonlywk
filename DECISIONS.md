@@ -22,6 +22,7 @@
 | D18 | 2026-12-03 | Studio shots with staging (RUN A, B, D, E; F optional) use a first frame: approved Flow still, then Frames to Video. RUN B split into B1 (S06 + S08 tail) and B2 (S07). One still (FD) serves RUN D and E | QC round 4: set drift and ignored poses | Ganesh |
 | D19 | 2026-12-03 | Edit, sound and assembly happen in HyperFrames through the Claude connector, not in Flow and not a desktop editor; Ganesh uploads the ElevenLabs audio | Flow editing spends credits | Ganesh |
 | D20 | 2026-12-03 | v1 cut keeps every beat at about 59s (over the 30-45s brief); hide watermarks with punch-ins on every clip; end card uses the real logo PNG Ganesh supplied; edit built with the open-source HyperFrames CLI (no HeyGen connector in session) | Ganesh's picks; see docs/film-bible/06-edit.md | Ganesh |
+| D21 | 2026-12-03 | v1 notes: S06 line becomes "is se achha Data Entry ka job kar leta"; S02 played as ridicule; "AC bund" (बंद); "Bina actor ke Paris?!" in one breath; "kaala jaadu" (काला जादू) said clearly; VO "Ad" as in "mad" (ElevenLabs regen); regenerate S01, S02, RUN A, S05, RUN B1, RUN D, RUN E via Frames to Video from their old first frames; phone screen on Dheeraj's first word (edit) | Ganesh's review of v1 | Ganesh |
 
 ## Open questions
 - Q1: CLOSED: logo PNG supplied 2026-12-03 (typeset wordmark)

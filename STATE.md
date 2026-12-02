@@ -32,4 +32,4 @@ Updated: 2026-12-03
 - All shots in; S11 "Dekh" not generated (edit skips it). Edit v1 rendered: 59.2s, 1920x1080, 24 fps, -14.2 LUFS, peak -1.2 dB. Cut list and adjustments: docs/film-bible/06-edit.md; source: edit/build.py.
 
 ## Next single action
-Ganesh watches v1 and gives notes (timing, levels, any line to trim); Claude revises edit/build.py and re-renders. Open: whether to make a 45s cut-down later.
+Ganesh regenerates the 7 shots in docs/prompts/flow/03-regen-v1-notes.md and picks the new VO take; Claude QCs, applies the edit fixes and renders v2.
