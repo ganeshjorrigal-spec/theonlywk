@@ -34,7 +34,7 @@ Acceptance: `docs/film-bible/01-strategy.md` fits on one page; every claim has a
 Reviewed by: —
 
 ## M3 Concept
-Status: IN PROGRESS (v1 concept + storyboard drafted from Ganesh's concept, awaiting review; M2 strategy drafted inside it)
+Status: READY FOR REVIEW (v2 approved in chat; strategy section inside 02-concept.md; originality PASS vs Film A)
 - M3.1 Three concepts with varied format and framework (idea, format, framework, why it works, why it might fail)
 - M3.2 Originality check against the reference films
 - M3.3 Concept chosen and logged in DECISIONS.md
@@ -43,7 +43,7 @@ Acceptance: `docs/film-bible/02-concept.md`; chosen concept logged.
 Reviewed by: —
 
 ## M4 Hook and script
-Status: NOT STARTED
+Status: READY FOR REVIEW (03-script.md locked; end-card line open to research tweak)
 - M4.1 Hook menu: five types, each with verbal, visual and audio layers; one chosen
 - M4.2 Three script versions (copywriter), scored (script-evaluation), one locked
 - M4.3 Timed script: beats (hook, set-up, tension, escalation, breaking point, turn, brand, offer, CTA) with seconds and word budget
@@ -51,7 +51,7 @@ Acceptance: `docs/film-bible/03-script.md` locked; runtime 30 to 45s.
 Reviewed by: —
 
 ## M5 Film design (pre-production bible)
-Status: NOT STARTED
+Status: IN PROGRESS (cast, look, sound, legal in 02-concept.md; assets in docs/prompts/flow/00-assets.md)
 - M5.1 Shot list / screenplay (screenwriter): every shot with duration, framing, lens, movement, action
 - M5.2 Storyboard / animatic for sign-off
 - M5.3 Characters: original casting briefs + character sheets, wardrobe
@@ -66,7 +66,7 @@ Acceptance: `docs/film-bible/04-design.md` + `05-shot-list.md`; every shot maps 
 Reviewed by: —
 
 ## M6 Production
-Status: NOT STARTED
+Status: IN PROGRESS (M6.2 shot prompts written: docs/prompts/flow/01-shots.md; generation not started)
 - M6.1 Base assets in Flow (character sheets, location plates, product/brand elements)
 - M6.2 Per-shot Veo prompts written and stored in `docs/prompts/flow/`
 - M6.3 Generations with QC per shot (face, continuity, artefacts)

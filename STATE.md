@@ -8,6 +8,8 @@ Updated: 2026-12-02 (evening)
 - Product note: docs/research/brand/2026-12-02_ai-ad-creation-workshop.md.
 - Concept + storyboard v2 "Kutte Ka Birthday": docs/film-bible/02-concept.md (45s, 20 shots, studio comedy; v1 in git history).
 
+- Script locked: docs/film-bible/03-script.md. Flow assets + voices: docs/prompts/flow/00-assets.md. Shot prompts S01-S20: docs/prompts/flow/01-shots.md.
+
 ## In flight
 - Ganesh reviewing concept v1; Gemini deep research running (was briefed for the summit; may need an addendum for AI Ad Creation audience).
 
@@ -27,4 +29,4 @@ Updated: 2026-12-02 (evening)
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next single action
-Ganesh shares the deep research and reviews concept v2 (Q4, Q5, Q8); then lock script (M4), character sheets and Flow prompts (M5/M6).
+Ganesh generates assets A1-A9 in Flow and test takes of S01, S02, S09 on Veo 3.1 Fast; shares deep research when ready.

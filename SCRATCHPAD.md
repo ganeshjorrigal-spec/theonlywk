@@ -11,4 +11,5 @@
 - [x] Ganesh wants the phone "actor" (0-3s) to be Dheeraj Dwivedi, voiced as a mimic of Samay Raina: awaiting clarification (who Dheeraj is; consent; no AI clone of Samay's voice)
 - [x] Rewrite docs/film-bible/02-concept.md as v2 once the actor-voice question is settled
 - [ ] Ganesh shares Gemini deep research output; archive + distil into docs/research/{market,audience}/
-- [ ] Ganesh reviews concept v2; answers Q4, Q5, Q8
+- [x] Ganesh reviews concept v2; answers Q4, Q5, Q8
+- [ ] Generate assets A1-A9 in Flow, then test takes S01, S02, S09
