@@ -15,4 +15,5 @@
 - [ ] Generate assets A1-A9 in Flow, then test takes S01, S02, S09
 - [x] Ganesh picks a Dheeraj voice preview; Claude saves it and generates lines 1 and 17
 - [ ] Ganesh picks VO, SFX and music takes; check music for vocals; regenerate groove 2nd take if wanted
-- [ ] Ganesh picks the takes for Dheeraj lines 1 and 17 (line 1 must fit about 3.5s)
+- [x] Ganesh picks the takes for Dheeraj lines 1 and 17 (take 1 default)
+- [ ] Download chosen audio from the ElevenLabs flow into a local 'audio' folder
