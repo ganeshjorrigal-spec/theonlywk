@@ -30,7 +30,7 @@ This is a deadpan desi comedy in the tradition of the best Indian ad films: real
 |---|---|---|---|
 | **Varun** | Producer running the shoot, about 30, wound tight | Rust-orange overshirt, white tee, lanyard with ID, hair wild, light stubble | Fast, high-strung Mumbai Hinglish (Veo lip-sync; ElevenLabs fallback) |
 | **Sunny** | Varun's friend, about 30, unbothered | Grey hoodie, round black glasses, packet of masala chips (unbranded) | Slow, dry, deadpan |
-| **Dheeraj** | The actor who cancels (fictional character) | Seen once at the end: party hat, plain black tee, at the dog's birthday | **Original ElevenLabs voice, designed by delivery traits only:** young Indian male, mid-20s, low energy, flat deadpan, slightly nasal, drawn-out vowels, long lazy pauses mid-sentence, says absurd things as if they were obvious. No real person is named or cloned. |
+| **Dheeraj** | The actor who cancels (fictional character) | Seen once at the end: voluminous curly hair, red-and-black buffalo-check flannel, steel watch, paper party hat, at the dog's birthday (look inspired by a reference photo; original face) | **Original ElevenLabs voice, designed by delivery traits only:** young Indian male, mid-20s, low energy, flat deadpan, slightly nasal, drawn-out vowels, long lazy pauses mid-sentence, says absurd things as if they were obvious. No real person is named or cloned. |
 | **Makeup artist** | 30s woman, practical | Black apron, brush belt, next to a ring light | Matter-of-fact |
 | **Venue manager** | 50s man, sweating | Half-sleeve checked shirt, AC remote in hand | Shouting from the doorway |
 | **AI actor** (in the Paris ad) | Original, glamorous man or woman (our invention) | Black tuxedo or evening gown | none |

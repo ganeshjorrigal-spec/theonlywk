@@ -107,7 +107,7 @@ Dheeraj's line is laid in from ElevenLabs.
 
 ### S18 (ingredients: dheeraj, dog_party)
 ```
-Medium shot, 35mm, static. In a living room decorated for a dog's birthday, a lanky 25-year-old Indian man in a paper party hat holds a phone to his ear with a sleepy deadpan face; beside him on the sofa an indie dog in a party hat sits next to a small cake with one candle. The dog barks once. [style block]
+Medium shot, 35mm, static. In a living room decorated for a dog's birthday, a slim 26-year-old Indian man with voluminous black curly hair, a red-and-black buffalo-check flannel shirt and a paper party hat holds a phone to his ear with a sleepy deadpan face; beside him on the sofa an indie dog in a party hat sits next to a small cake with one candle. The dog barks once. [style block]
 ```
 
 ### S19 (ingredients: varun, studio, night)

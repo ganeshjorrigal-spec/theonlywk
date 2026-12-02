@@ -18,8 +18,9 @@ Character turnaround sheet on a plain light-grey background, 4 views: front, thr
 ```
 
 ## A3 DHEERAJ: reference portrait (ingredient: `dheeraj`)
+Inspiration from Ganesh's photo: **wardrobe and hair vibe only** (curly hair, red-black buffalo check, steel watch, stand-up-comic energy). Do NOT upload the photo to Flow as an ingredient: it shows a real person, and the face must be original. Expression stays deadpan, not smiling.
 ```
-Medium shot of a 25-year-old Indian man with a lanky build, sleepy deadpan expression, messy medium-length hair, light patchy stubble, wearing a plain black tee and a shiny paper party hat, holding a phone to his ear. Plain background. [shared style line]
+Medium shot of a 26-year-old Indian man, slim build, oval face with soft jawline, heavy-lidded sleepy eyes, thin patchy moustache and chin stubble, voluminous tight black curly hair, deadpan unimpressed expression with mouth closed. Wearing a red-and-black buffalo-check flannel shirt with sleeves rolled to the forearm, a chunky steel wristwatch, a shiny paper party hat perched on his curls, holding a phone to his ear. Plain background. [shared style line]
 ```
 
 ## A4 MAKEUP ARTIST (ingredient: `makeup`)
