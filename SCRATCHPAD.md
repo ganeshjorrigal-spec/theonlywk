@@ -25,3 +25,4 @@
 - [ ] Ganesh listens to S01 (0.60-2.40) and S09 (2.75-6.40) and confirms the words
 - [x] Ganesh decides S09 eyeline: to camera (fine)
 - [x] Review S03-S19 prompts against round 2/3 rules; rewrite (D16)
+- [ ] Ganesh questions one-shot-per-generation; Claude proposed clubbing same-setup shots (19 runs to about 12); awaiting Ganesh's pick before rewriting prompts
