@@ -1,6 +1,7 @@
 # Flow shot prompts: "Kutte Ka Birthday" (Veo 3.1)
 
 ## How to use
+- **Clip rule (from QC round 2):** one line OR one action per clip. Put "No captions, no subtitles, no on-screen text of any kind." as the FIRST sentence. End with "holds still, silent" so Veo does not ad-lib to fill 8 seconds. Never put an emotional change in the same clip as the line; cut to a reaction shot instead.
 - **Dialogue rule:** never put "…" inside a quoted line, because Veo turns it into a long pause. Say "in one continuous breath" and "within the first half second" when the line has to start immediately.
 - **Model:** Veo 3.1 Fast for test takes, Veo 3.1 Quality for the approved final takes.
 - **Mode:** **Ingredients to Video** with the listed ingredients from `00-assets.md`. For shot 10, use Frames to Video, as marked.
@@ -14,9 +15,15 @@
 
 ### S01 HOOK (ingredients: varun, standee, studio)
 ```
-Ultra-wide 14mm lens, low angle, static camera, wide-angle distortion. A white-cyclorama shoot studio set up for a luxury perfume ad: softboxes, a ring light, idle crew on apple boxes, and directly behind the main subject a life-size cardboard standee of a curly-haired actor in a tuxedo holding a perfume bottle. A 30-year-old Indian man in a rust-orange overshirt and lanyard stands in the middle of the set. His phone rings; he answers it on speaker, beaming with excitement and glancing proudly at the standee, and says brightly in Hindi in one quick breath: "Dheeraj sir! Set ready hai!" Then he listens and his smile slowly freezes and drains away over the next three seconds until he looks stunned. Flat cool work light. Audio: studio hum, ringtone, his line, then silence while he listens. [style block]
+No captions, no subtitles, no on-screen text of any kind. Ultra-wide 14mm lens, low angle, static camera, wide-angle distortion. A white-cyclorama shoot studio set up for a luxury perfume ad: softboxes, a ring light, crew sitting still on apple boxes, and right behind the main subject a life-size cardboard standee of a curly-haired actor in a tuxedo holding a perfume bottle. A 30-year-old Indian man in a rust-orange overshirt and lanyard stands in the middle of the set holding his phone flat in front of his chest on speakerphone. At the very start he looks at the phone, beams with excitement, and says brightly in Hindi in one quick breath: "Dheeraj sir! Set ready hai!" Then he stays still, holding the phone flat in front of him, listening silently with the smile still on his face, mouth closed. He does not speak again. The crew stays still. Audio: studio hum, his one line, then silence. [style block]
 ```
-Generate at 6s. Dheeraj's line is laid in from ElevenLabs over the listening part. The caller-ID flash ("DHEERAJ ⭐ calling") is composited in the edit.
+Use only 0 to about 2.5s (his line plus a beat of listening). The reaction is NOT in this clip; it happens in S02.
+
+### S01i INSERT: the phone (ingredients: studio)
+```
+No captions, no subtitles, no on-screen text, no readable screen. Extreme close-up, 100mm macro, static. A smartphone held flat in a man's hand on speakerphone, screen facing up but out of focus, in a white photo studio; the hand trembles very slightly. No face in frame. Audio: room tone only. [style block]
+```
+About 1.5s in the cut. Dheeraj's ElevenLabs line plays over S01's tail, then this insert, and his punchline lands on the head of S02 (L-cut). The caller-ID graphic ("DHEERAJ ⭐ calling") is composited on this insert.
 
 ### S02 (ingredients: varun, studio)
 ```
@@ -57,9 +64,9 @@ Medium close-up, 50mm, static. Still kneeling, the man in the rust-orange oversh
 
 ### S09 TURN (ingredients: sunny, studio)
 ```
-Close-up, 85mm, static. Background: the same white-cyclorama shoot studio with softboxes, softly blurred; not a home. The calm man in the grey hoodie and round glasses is already chewing as the shot begins. Within the first half second, without any pause, he says slowly and dryly with a small smirk in Hindi: "Tension kyun le raha hai? Main hoon na." Then he pops another chip in. [style block]
+No captions, no subtitles, no on-screen text of any kind. Close-up, 85mm, static. Background: the white-cyclorama shoot studio with a softbox, softly blurred. The calm man in the grey hoodie and round glasses has just swallowed a chip; his hands rest still holding an unbranded yellow chips packet at chest height. Within the first half second, in ONE continuous breath with no pause, he says slowly and dryly with a small smirk in Hindi: "Tension kyun le raha hai? Main hoon na." After the line he gives a tiny confident nod and holds still, silent. He does not eat during the line. [style block]
 ```
-Generate at 4s. Any silence before the line gets trimmed in the edit.
+Use only the line plus the nod (about 3s).
 
 ### S10 TIME-SKIP (Frames to Video; first frame = an approved still of this framing)
 Generate a first-frame still from A8 with Varun asleep in the director's chair and Sunny at the production table, then:
