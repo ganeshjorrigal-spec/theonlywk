@@ -1,0 +1,35 @@
+{
+ "clip": "S01",
+ "duration_s": 7.94,
+ "speech_segments_s": [
+  [
+   0.81,
+   2.61
+  ],
+  [
+   4.68,
+   5.49
+  ],
+  [
+   5.94,
+   7.23
+  ]
+ ],
+ "first_word_s": 0.81,
+ "last_word_s": 7.23,
+ "pauses_s": [
+  [
+   2.61,
+   4.68,
+   2.07
+  ],
+  [
+   5.49,
+   5.94,
+   0.45
+  ]
+ ],
+ "face_found_frames_pct": 99.5,
+ "lipsync_best_lag_s": -0.292,
+ "lipsync_corr": 0.11
+}

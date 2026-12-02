@@ -1,0 +1,16 @@
+{
+ "clip": "S02",
+ "duration_s": 7.94,
+ "speech_segments_s": [
+  [
+   0.54,
+   1.71
+  ]
+ ],
+ "first_word_s": 0.54,
+ "last_word_s": 1.71,
+ "pauses_s": [],
+ "face_found_frames_pct": 99.5,
+ "lipsync_best_lag_s": -0.417,
+ "lipsync_corr": 0.18
+}
