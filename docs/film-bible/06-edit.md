@@ -53,3 +53,25 @@ Shot timings are in edit/build.py (v1 list kept in git history).
 - 20.15-22.25: Excel daydream thought bubble (data_entry_job.xlsx filling in, chai, "AC chalu").
 - 28.15-30.95: "6 ghante baad..." label with a clock sticker on the time-lapse.
 Stickers: Noto Color Emoji (SIL Open Font Licence) cut out with white die-cut borders.
+
+## v4 (2026-12-03, after the professor's review of v3; D23)
+Source: edit/build.py + edit/overlays.py (v3 kept in git history). Runtime 48.2s, -14.2 LUFS, TP -1.3 dBFS.
+
+| T | Shot | Notes |
+|---|---|---|
+| 0.00-2.50 | S01 v2 (logos inpainted, tools/mask_red.py) | J-cut: Dheeraj's "Bro" lands at 2.31 |
+| 2.50-7.20 | S01i caller-ID | New ElevenLabs line 1 "Bro... shoot cancel. Meri bua ke bete ke kutte ka birthday hai."; Bua chain stickers re-timed to its words |
+| 7.20-9.00 | Shot A | Deadpan "Kutte ka... birthday?"; 1.25x punch hides Veo's burned-in subtitle |
+| 9.00-13.38 | RUN A v2 (makeup, then manager punch-in) | Gap closed; manager in 0.13s after the makeup artist; +Rs 15,000 tag kept |
+| 13.38-14.68 | S05 | AC cut to 1.3s; new relay clunk; thermometer compressed |
+| 14.68-18.00 | RUN B1 v2 from "Is se achha" | Excel bubble kept; shehnai stops on Sunny's first word |
+| 18.00-19.30 | Shot B | L-cut: "Tension mat le" starts at 17.00 over Varun's slump |
+| 19.30-22.47 | S10 timelapse | Groove only here (starts 0.2s after "Main hoon na"), stops on click + chime; 2-frame gold flash |
+| 22.47-27.07 | Paris (RUN C / S12b / RUN C) | New ElevenLabs luxury stem, spray, SAANJH |
+| 27.07-33.55 | Shot C, then Shot D (1.32x cut-in on Sunny) | Laptop logo removed; smash cut from Paris to silence; groove at 0.06 under the brand line |
+| 33.40-37.10 | Ring J-cut into S18 | RUN F landscape shot dropped; new line 17 "Bro... cake cut gaya. Aa jaun?"; bark; no music |
+| 37.10-39.80 | Shot E | "Rehne de. Kutte ko wish kar dena." spoken; hang-up tone |
+| 39.80-48.20 | End card | New VO "Shoot cancel ho sakta hai. Add nahi. AI Add Creation Live, har Sunday, The Only Workshop."; groove under it |
+
+Removed: RUN B2 (kya hua + chips), S09, RUN D, RUN E, RUN F, chip crunch. Subtitles re-written to the new audio; style unchanged.
+Open: Shot C/D words not transcribed (lines inferred from mouth timing and the prompts); Ganesh to confirm by ear. Paris music take B not checked for vocals by ear.

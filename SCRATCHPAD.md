@@ -41,4 +41,5 @@
 - [x] v2 touch-ups (Ganesh 05:37): subtitles (not on end card); stickers for Dheeraj's 'bua ke bete ke kutte ka birthday' chain (bua, her son, his dog); animation of Varun imagining a data-entry/Excel job; similar visual aids where they help, without overdoing it
 - [x] Edit v3 rendered (subtitles + stickers)
 - [ ] Ganesh reviews v3
-- [ ] v4 (Ganesh 15:58): professor reviewed v3; Gemini feedback in docs/archive/2026-12-03_gemini-v3-feedback.md. Edit the final version per that plan (about 44s, new Shots A to E, J/L-cuts, One Boss mix, Paris luxury stem, new Dheeraj lines and VO via ElevenLabs, Apple logos masked, landscape phone shot dropped). IGNORE its advice to remove stickers on frames that stay in the cut. Raise objections.
+- [x] v4 (Ganesh 15:58): professor reviewed v3; Gemini feedback in docs/archive/2026-12-03_gemini-v3-feedback.md. Edit the final version per that plan (about 44s, new Shots A to E, J/L-cuts, One Boss mix, Paris luxury stem, new Dheeraj lines and VO via ElevenLabs, Apple logos masked, landscape phone shot dropped). IGNORE its advice to remove stickers on frames that stay in the cut. Raise objections.
+- [ ] Ganesh reviews v4 by ear: Shot C/D words, Paris music (vocals?), hang-up tone

@@ -29,7 +29,7 @@ Updated: 2026-12-03
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next si## QC status
-- Edit v3 rendered (61.1s, -14.2 LUFS): v2 cut + Hinglish subtitles + sticker moments (docs/film-bible/06-edit.md). Source: edit/build.py + edit/overlays.py.
+- Edit v4 rendered (48.2s, -14.2 LUFS) per the Gemini review of v3 (docs/archive/2026-12-03_gemini-v3-feedback.md); D23; cut list in docs/film-bible/06-edit.md.
 
 ## Next single action
-Ganesh reviews v3 (subtitle wording, sticker timing, anything over-done) and checks the dialogue by ear; then decide on Veo 3.1 Quality finals and/or a 45s cut-down.
+Ganesh reviews v4 by ear (Shot C/D words, Paris music, hang-up tone); then decide on Veo 3.1 Quality finals.

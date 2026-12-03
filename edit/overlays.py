@@ -1,27 +1,24 @@
 """Overlay layer for v3: Hinglish subtitles + sticker moments. Imported by build.py."""
 
 SUBS = [
-    (0.15, 2.40, 'Dheeraj sir, set ready hai!'),
-    (2.55, 3.35, 'Bro…'),
-    (3.37, 4.85, 'aaj shoot cancel kar de…'),
-    (5.10, 7.85, 'meri bua ke bete ke kutte ka <b>birthday</b> hai.'),
-    (8.15, 9.50, '<b>Kutte</b> ka birthday?'),
-    (10.70, 13.05, 'Sir, ring light ke <b>pandrah hazaar</b> extra lagenge.'),
-    (13.40, 15.25, 'Do baje ke baad <b>AC bund!</b>'),
-    (17.80, 19.30, 'Bhagwan utha le mujhe…'),
-    (20.05, 22.25, 'is se achha <b>Data Entry</b> ka job kar leta!'),
-    (22.30, 23.40, 'Bhai, kya hua?'),
-    (24.45, 25.60, 'Tension kyun le raha hai?'),
-    (26.40, 27.90, 'Main hoon na.'),
-    (36.90, 38.10, 'Bina actor ke <b>Paris?!</b>'),
-    (38.15, 40.40, 'Actor birthday pe gaya, ad Paris gaya.'),
-    (41.25, 43.20, 'Bhai tu kaunsa <b>kaala jaadu</b> seekh ke aaya hai?'),
-    (43.95, 44.95, 'Kaala jaadu nahi.'),
-    (45.45, 46.40, '<b>The Only Workshop.</b>'),
-    (47.20, 48.50, 'AI Ad Creation. Sunday ko.'),
-    (49.25, 51.35, 'Bro… birthday ho gaya…'),
-    (51.55, 52.40, 'aa jaun?'),
-    (52.75, 54.20, 'Rehne de. <b>Kutte ko wish kar dena.</b>'),
+    (0.15, 2.30, 'Dheeraj sir, set ready hai!'),
+    (2.32, 3.10, 'Bro…'),
+    (3.20, 4.35, 'shoot <b>cancel</b>.'),
+    (4.50, 7.15, 'Meri bua ke bete ke kutte ka <b>birthday</b> hai.'),
+    (7.45, 8.95, '<b>Kutte</b> ka… birthday?'),
+    (9.18, 11.45, 'Sir, ring light ke <b>pandrah hazaar</b> extra lagenge.'),
+    (11.55, 13.30, 'Do baje ke baad <b>AC band hoga!</b>'),
+    (14.75, 16.95, 'Is se achha <b>Data Entry</b> ka job kar leta!'),
+    (17.00, 18.10, 'Tension mat le.'),
+    (18.25, 19.25, 'Main hoon na.'),
+    (27.20, 28.05, 'Ek raat mein… <b>Paris?!</b>'),
+    (28.15, 28.65, 'Haan.'),
+    (28.75, 29.60, 'Kaunsa <b>kaala jaadu</b> hai yeh?'),
+    (29.75, 31.40, 'Kaala jaadu nahi. <b>The Only Workshop.</b>'),
+    (31.45, 33.50, 'AI Ad Creation, har <b>Sunday</b> live.'),
+    (34.15, 35.90, 'Bro… <b>cake cut gaya.</b>'),
+    (36.10, 36.95, 'Aa jaun?'),
+    (37.33, 39.10, 'Rehne de. <b>Kutte ko wish kar dena.</b>'),
 ]
 
 CSS = """
@@ -57,7 +54,7 @@ def html():
     subs = "\n".join(
         f'<div class="clip sub" data-start="{a:.2f}" data-duration="{b-a:.2f}"><span>{t}</span></div>' for a, b, t in SUBS)
     chain = """
-<div id="chain" class="clip ov" data-start="5.12" data-duration="2.73">
+<div id="chain" class="clip ov" data-start="4.80" data-duration="2.40">
   <img id="c_bua" class="stk" src="assets/st/bua.png" style="left:90px;top:70px;width:210px">
   <div id="l_bua" class="pill" style="left:310px;top:140px">Bua</div>
   <img id="c_beta" class="stk" src="assets/st/beta.png" style="left:90px;top:320px;width:210px">
@@ -69,11 +66,11 @@ def html():
   <div id="l_cake" class="pill y" style="left:1415px;top:380px;font-size:64px">ka BIRTHDAY!!</div>
 </div>"""
     tag = """
-<div id="tagov" class="clip ov" data-start="11.70" data-duration="1.40">
+<div id="tagov" class="clip ov" data-start="10.15" data-duration="1.30">
   <div id="tag" class="pill r" style="left:820px;top:120px;font-size:84px;transform-origin:10% 50%">+&#8377;15,000</div>
 </div>"""
     thermo = """
-<div id="thermo" class="clip ov" data-start="15.45" data-duration="2.35">
+<div id="thermo" class="clip ov" data-start="13.38" data-duration="1.30">
   <div class="tube"><div class="fill"></div></div>
   <div class="bulb"></div>
   <div id="temp" class="pill" style="left:1360px;top:560px;font-size:70px">24&deg;C</div>
@@ -83,7 +80,7 @@ def html():
     trs = "".join(
         "<tr>" + "".join(f'<td><span class="cell r{i}">{c}</span></td>' for c in r) + "</tr>" for i, r in enumerate(rows))
     dream = f"""
-<div id="dream" class="clip ov" data-start="20.15" data-duration="2.10">
+<div id="dream" class="clip ov" data-start="14.90" data-duration="2.10">
   <div class="dot d1" style="left:1085px;top:330px;width:34px;height:34px"></div>
   <div class="dot d2" style="left:1120px;top:270px;width:52px;height:52px"></div>
   <div class="dot d3" style="left:1160px;top:200px;width:72px;height:72px"></div>
@@ -96,7 +93,7 @@ def html():
   <div id="d_ac" class="pill" style="left:1600px;top:400px;font-size:40px">AC chalu &#10052;</div>
 </div>"""
     later = """
-<div id="later" class="clip ov" data-start="28.15" data-duration="2.80">
+<div id="later" class="clip ov" data-start="19.35" data-duration="2.80">
   <img id="clk" class="stk" src="assets/st/clock.png" style="left:60px;top:50px;width:170px">
   <div id="l_later" class="pill" style="left:240px;top:95px;font-size:60px">6 ghante baad&hellip;</div>
 </div>"""
@@ -105,27 +102,27 @@ def html():
 JS = """
 const pop=(s,t,d=0.35)=>tl.fromTo(s,{scale:0,rotation:-14,opacity:0},{scale:1,rotation:0,opacity:1,duration:d,ease:"back.out(2.4)"},t);
 const slide=(s,t)=>tl.fromTo(s,{x:-30,opacity:0},{x:0,opacity:1,duration:0.25,ease:"power3.out"},t);
-// Bua chain, on Dheeraj's words
-pop("#c_bua",5.18); slide("#l_bua",5.30);
-pop("#c_beta",5.68); slide("#l_beta",5.80);
-pop("#c_kutta",6.18); slide("#l_kutta",6.30);
-pop("#c_cake",6.95,0.45); pop("#c_pop",7.05); pop("#l_cake",7.10);
-tl.to("#c_pop",{rotation:14,duration:0.15,yoyo:true,repeat:3,ease:"sine.inOut"},7.45);
+// Bua chain, on Dheeraj's v4 word timings
+pop("#c_bua",4.85); slide("#l_bua",4.97);
+pop("#c_beta",5.33); slide("#l_beta",5.45);
+pop("#c_kutta",5.89); slide("#l_kutta",6.01);
+pop("#c_cake",6.42,0.40); pop("#c_pop",6.52); pop("#l_cake",6.57);
+tl.to("#c_pop",{rotation:14,duration:0.12,yoyo:true,repeat:3,ease:"sine.inOut"},6.85);
 // price tag swing
-pop("#tag",11.72,0.4);
-tl.to("#tag",{rotation:-7,duration:0.18,yoyo:true,repeat:3,ease:"sine.inOut"},12.15);
-// thermometer
-pop("#thermo .tube",15.50); pop("#thermo .bulb",15.50); pop("#temp",15.62);
-tl.fromTo("#thermo .fill",{height:"22%"},{height:"94%",duration:1.2,ease:"power1.in"},16.45);
+pop("#tag",10.20,0.35);
+tl.to("#tag",{rotation:-7,duration:0.16,yoyo:true,repeat:3,ease:"sine.inOut"},10.60);
+// thermometer, compressed into the 1.3s AC beat
+pop("#thermo .tube",13.40,0.25); pop("#thermo .bulb",13.40,0.25); pop("#temp",13.48,0.25);
+tl.fromTo("#thermo .fill",{height:"22%"},{height:"94%",duration:0.75,ease:"power1.in"},13.75);
 const T={v:24}; const tempEl=document.querySelector("#temp");
-tl.fromTo(T,{v:24},{v:41,duration:1.2,ease:"power1.in",onUpdate:()=>{tempEl.innerHTML=Math.round(T.v)+"&deg;C";}},16.45);
-pop("#hot",17.25);
+tl.fromTo(T,{v:24},{v:41,duration:0.75,ease:"power1.in",onUpdate:()=>{tempEl.innerHTML=Math.round(T.v)+"&deg;C";}},13.75);
+pop("#hot",14.35,0.25);
 // Excel daydream
-pop("#dream .d1",20.17,0.2); pop("#dream .d2",20.24,0.2); pop("#dream .d3",20.31,0.2);
-tl.fromTo("#dream .cloud",{scale:0.2,opacity:0,transformOrigin:"0% 60%"},{scale:1,opacity:1,duration:0.4,ease:"back.out(1.8)"},20.36);
-tl.fromTo("#dream .cell",{opacity:0,x:-10},{opacity:1,x:0,duration:0.12,stagger:0.09,ease:"none"},20.80);
-pop("#d_chai",21.15); pop("#d_relief",21.35); pop("#d_ac",21.55);
+pop("#dream .d1",14.92,0.2); pop("#dream .d2",14.99,0.2); pop("#dream .d3",15.06,0.2);
+tl.fromTo("#dream .cloud",{scale:0.2,opacity:0,transformOrigin:"0% 60%"},{scale:1,opacity:1,duration:0.35,ease:"back.out(1.8)"},15.11);
+tl.fromTo("#dream .cell",{opacity:0,x:-10},{opacity:1,x:0,duration:0.1,stagger:0.07,ease:"none"},15.50);
+pop("#d_chai",15.85); pop("#d_relief",16.05); pop("#d_ac",16.25);
 // time-skip label
-pop("#clk",28.20); slide("#l_later",28.35);
-tl.to("#clk",{rotation:12,duration:0.12,yoyo:true,repeat:5,ease:"sine.inOut"},28.6);
+pop("#clk",19.40); slide("#l_later",19.55);
+tl.to("#clk",{rotation:12,duration:0.12,yoyo:true,repeat:5,ease:"sine.inOut"},19.80);
 """

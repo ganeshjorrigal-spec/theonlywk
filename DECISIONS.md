@@ -37,3 +37,7 @@
 - Q8: CLOSED: fictional (D12)
 - Q9: CLOSED: S09 to camera is fine (Ganesh, 2026-12-03)
 - Q10: CLOSED: punch-in on every clip (D20)
+
+## D23 (2026-12-03): v4 edit follows the Gemini review of v3, with exceptions
+Adopted: ~44-48s cut, Shots A to E, J/L-cuts, music only on timelapse/Paris/brand bed/end card, new ElevenLabs lines 1 and 17 and VO, Apple logos removed, RUN F dropped.
+Not adopted (Ganesh's call or Claude objection): stickers stay on surviving frames (Ganesh); subtitle style kept (yellow keywords); "bina budget" not used; Sunny accent fix unneeded (S09 replaced by Shot B); Shot D is a two-shot, so a 1.32x cut-in stands in for the angle change; runtime 48.2s, not forced to 44s (end-card VO is 7s).
