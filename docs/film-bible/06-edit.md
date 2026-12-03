@@ -43,3 +43,13 @@ About 59s (Ganesh chose "keep everything" on 2026-12-03, over the 30-45s brief).
 - RUN D v2 and RUN E v2: one-breath "Bina actor ke Paris?!"; "kaala jaadu" lines.
 - End VO v2 (Ganesh's pick, "Add" spelling).
 Shot timings are in edit/build.py (v1 list kept in git history).
+
+## v3 (2026-12-03, touch-ups; D22)
+61.1s, -14.2 LUFS, peak -1.2 dBFS. Same cut as v2, plus an overlay layer (`edit/overlays.py`, stickers in `edit/stickers/`):
+- Hinglish subtitles for every spoken line (DM Sans 800, black outline, key words in yellow); none on the end card or the Paris ad.
+- 5.1-7.85: Bua chain stickers (Bua -> unka beta -> bete ka kutta -> "ka BIRTHDAY!!" cake + popper), each on Dheeraj's word.
+- 11.7: "+Rs 15,000" red price tag swings in on "pandrah hazaar".
+- 15.5-17.8: thermometer climbs 24 to 41 C as the AC dies; sweating-face sticker.
+- 20.15-22.25: Excel daydream thought bubble (data_entry_job.xlsx filling in, chai, "AC chalu").
+- 28.15-30.95: "6 ghante baad..." label with a clock sticker on the time-lapse.
+Stickers: Noto Color Emoji (SIL Open Font Licence) cut out with white die-cut borders.

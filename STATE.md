@@ -29,7 +29,7 @@ Updated: 2026-12-03
 - No "5 hours" brand claim; time-skip shown visually.
 
 ## Next si## QC status
-- Edit v2 rendered (61.0s, -14.2 LUFS) with all seven regens from the v1 notes; QC in docs/qc/2026-12-03_round6.md; changes in docs/film-bible/06-edit.md.
+- Edit v3 rendered (61.1s, -14.2 LUFS): v2 cut + Hinglish subtitles + sticker moments (docs/film-bible/06-edit.md). Source: edit/build.py + edit/overlays.py.
 
 ## Next single action
-Ganesh watches v2 and checks by ear: "set ready hai", "AC bund", "Data Entry", "kaala jaadu", "Ad"; sends notes or approves. Then optional: Veo 3.1 Quality finals and/or a 45s cut-down.
+Ganesh reviews v3 (subtitle wording, sticker timing, anything over-done) and checks the dialogue by ear; then decide on Veo 3.1 Quality finals and/or a 45s cut-down.

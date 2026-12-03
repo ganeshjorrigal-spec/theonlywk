@@ -45,6 +45,7 @@ A = [
     ("vo",       "vo_v2.wav",                   54.55, 0.0, 5.75, 1.0, 0, 0.1),
 ]
 
+import overlays as OV
 def f(x): return f"{x:.3f}".rstrip("0").rstrip(".")
 
 vids = []
@@ -80,12 +81,14 @@ html, body {{ width:1920px; height:1080px; overflow:hidden; background:var(--gro
 #facts b {{ color:var(--accent); font-weight:700; }}
 #url {{ font-size:38px; font-weight:600; color:var(--ink); border-top:2px solid #d8d4cc; padding-top:22px; }}
 #fadeblack {{ position:absolute; inset:0; background:#000; opacity:0; }}
+{OV.CSS}
 </style>
 </head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="{f(TOTAL)}" data-width="1920" data-height="1080" data-fps="24">
 {chr(10).join(vids)}
 <div id="saanjh" class="clip" data-start="33.6" data-duration="1.37">SAANJH</div>
+{OV.html()}
 <div id="endcard" class="clip" data-start="{f(END_T)}" data-duration="{f(TOTAL-END_T)}">
   <img id="logo" src="assets/logo.png" alt="The Only Workshop" />
   <div id="prod">AI Ad Creation Live</div>
@@ -105,6 +108,7 @@ tl.fromTo("#prod", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.5, 
 tl.fromTo("#facts", {{ opacity: 0, y: 18 }}, {{ opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }}, {f(END_T+0.75)});
 tl.fromTo("#url", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.5 }}, {f(END_T+1.15)});
 tl.fromTo("#fadeblack", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.6, ease: "none" }}, {f(TOTAL-0.6)});
+{OV.JS}
 window.__timelines["main"] = tl;
 tl.seek(0);
 </script>

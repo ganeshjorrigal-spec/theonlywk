@@ -38,4 +38,6 @@
 - [x] Ganesh regenerates the 7 shots in 03-regen-v1-notes.md and uploads them
 - [x] Edit v2 rendered
 - [ ] Ganesh reviews v2 by ear
-- [ ] v2 touch-ups (Ganesh 05:37): subtitles (not on end card); stickers for Dheeraj's 'bua ke bete ke kutte ka birthday' chain (bua, her son, his dog); animation of Varun imagining a data-entry/Excel job; similar visual aids where they help, without overdoing it
+- [x] v2 touch-ups (Ganesh 05:37): subtitles (not on end card); stickers for Dheeraj's 'bua ke bete ke kutte ka birthday' chain (bua, her son, his dog); animation of Varun imagining a data-entry/Excel job; similar visual aids where they help, without overdoing it
+- [x] Edit v3 rendered (subtitles + stickers)
+- [ ] Ganesh reviews v3
